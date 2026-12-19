@@ -1,0 +1,15 @@
+{
+ "publish": true,
+ "post_at": "2026-12-20T12:15:00+09:00",
+ "cat": "생활경보",
+ "date": "12.20",
+ "voice": "ko-KR-SunHiNeural",
+ "rate": "+18%",
+ "segs": [
+  {"lines": [["갑자기 통장에 ", "*49만원"], ["*이 조건", "이면 들어옴"]], "say": "갑자기 통장에 49만원, 이 조건이면 들어옵니다.", "img": "Realistic photo of a Korean senior's hand holding a smartphone showing a bank app deposit notification, warm home lighting, no readable text, no faces", "q": ["bank deposit phone", "money notification"]},
+  {"lines": [["국세청 근로장려금"], ["*110만가구", " 지급"]], "src": "연합뉴스", "say": "국세청이 근로장려금을 110만 가구에 지급했습니다.", "img": "Realistic news photo of a Korean government tax office building exterior in daylight, no readable text", "q": ["tax office building"]},
+  {"lines": [["받은 가구 절반은"], ["*60대 이상"]], "src": "연합뉴스", "say": "받은 가구의 절반 이상이 60대 이상입니다. 현금 선택자는 통지서와 신분증을 들고 우체국으로 가세요.", "img": "Realistic photo of an elderly Korean person at a post office counter, seen from behind, no faces visible, no readable text", "q": ["post office counter elderly"]},
+  {"lines": [["내년 9월 신청부터"], ["*기준 완화", " 더 받는다"]], "src": "연합뉴스", "say": "내년 9월 신청분부터 소득 기준이 완화되고 최대 지급액도 오릅니다.", "img": "Realistic photo of a calendar and Korean won banknotes on a wooden table, soft light, no readable text", "q": ["korean won calendar"]}
+ ],
+ "caption": "갑자기 통장에 49만원, '이 조건'이면 들어왔습니다\n\n국세청이 17일 상반기분 근로장려금 5,382억원을 전국 110만가구에 지급했습니다. 가구당 평균 49만원입니다(연합뉴스).\n받은 가구 중 60대 이상이 54.5%입니다.\n현금 지급을 선택했다면 등기로 온 '국세환급금 통지서'와 신분증을 들고 우체국에서 받으세요.\n2027년 귀속분(2027년 9월 신청)부터 소득 기준이 완화됩니다. 단독가구 2,200만원 미만 → 2,600만원 미만, 최대 지급액 165만원 → 180만원.\n\n부모님께도 보내드리세요\n\n#생활경보 #오늘의뉴스 #근로장려금 #국세청 #지원금 #장려금 #통장확인\n"
+}
