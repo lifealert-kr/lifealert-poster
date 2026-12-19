@@ -1,0 +1,78 @@
+name: news
+# queue/news-YYYY-MM-DD-HHMM.json 을 post_at(KST)에 게시. push 하면 미리보기만 만듦(게시 X).
+on:
+  schedule:
+    - cron: "10 21 * * *"   # 06:10 KST 시작 → 06:30까지 대기 후 게시
+    - cron: "55 2 * * *"    # 11:55 KST 시작 → 12:15까지 대기 후 게시
+  push:
+    paths: ["queue/news-*.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: news
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2}
+      - name: pick
+        id: pick
+        run: |
+          python3 - <<'PY'
+          import json,glob,os,datetime,subprocess
+          KST=datetime.timezone(datetime.timedelta(hours=9)); now=datetime.datetime.now(KST)
+          ev=os.environ.get("GITHUB_EVENT_NAME")
+          done=set(open("posted.txt").read().split()) if os.path.exists("posted.txt") else set()
+          f=""; mode=""
+          if ev=="push":
+              ch=subprocess.run(["git","diff","--name-only","HEAD~1","HEAD","--","queue/"],capture_output=True,text=True).stdout.split()
+              ch=[c for c in ch if c.startswith("queue/news-") and c.endswith(".json") and os.path.exists(c)]
+              if ch: f=ch[-1]; mode="preview"
+          else:
+              for c in sorted(glob.glob("queue/news-*.json")):
+                  S=json.load(open(c)); at=datetime.datetime.fromisoformat(S["post_at"])
+                  if S.get("publish") and c not in done and at-datetime.timedelta(minutes=40)<=now<=at+datetime.timedelta(hours=3): f=c; mode="post"; break
+          print("now",now,"file",f,"mode",mode)
+          open(os.environ["GITHUB_OUTPUT"],"a").write(f"file={f}\nmode={mode}\n")
+          PY
+      - name: tools
+        if: steps.pick.outputs.file != ''
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install -q pillow edge-tts gTTS requests
+          npm pack pretendard >/dev/null && tar xzf pretendard-*.tgz
+          cp package/dist/public/static/Pretendard-{Black,ExtraBold,Medium}.otf template/
+      - name: render
+        if: steps.pick.outputs.file != ''
+        env:
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+          GEMINI_KEY: ${{ secrets.GEMINI_KEY }}
+        run: |
+          F="${{ steps.pick.outputs.file }}"; N=$(basename "$F" .json); mkdir -p work
+          if [ -f "out/$N.mp4" ]; then cp "out/$N.mp4" work/out.mp4; cp "out/$N.log" work/log.txt; echo "미리보기 영상 재사용"; else python3 template/news.py "$F" "$PWD/work"; fi
+          python3 -c "import json;open('caption.txt','w').write(json.load(open('${{ steps.pick.outputs.file }}'))['caption'])"
+      - name: wait-until-time
+        if: steps.pick.outputs.mode == 'post'
+        run: |
+          python3 - <<'PY'
+          import json,datetime,time
+          at=datetime.datetime.fromisoformat(json.load(open("${{ steps.pick.outputs.file }}"))["post_at"])
+          w=(at-datetime.datetime.now(at.tzinfo)).total_seconds(); print("wait",w)
+          if w>0: time.sleep(min(w,2700))
+          PY
+      - name: post
+        if: steps.pick.outputs.mode == 'post'
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: python3 scripts/post_reel.py work/out.mp4 caption.txt | tee post.log
+      - name: save
+        if: steps.pick.outputs.file != ''
+        run: |
+          F="${{ steps.pick.outputs.file }}"; N=$(basename "$F" .json)
+          mkdir -p out && cp work/out.mp4 "out/$N.mp4" && cp work/log.txt "out/$N.log"
+          git config user.name lifealert-bot && git config user.email tjpicknow@gmail.com
+          git pull -q --rebase origin main || true
+          [ "${{ steps.pick.outputs.mode }}" = post ] && echo "$F" >> posted.txt
+          rm -f template/*.otf
+          git add out posted.txt && git commit -qm "${{ steps.pick.outputs.mode }} $N" && git push -q origin HEAD:main

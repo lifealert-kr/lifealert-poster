@@ -1,7 +1,5 @@
 name: scheduled
 on:
-  schedule:
-    - cron: "0 12 * * *"   # 21:00 KST
   workflow_dispatch:
 permissions:
   contents: write
