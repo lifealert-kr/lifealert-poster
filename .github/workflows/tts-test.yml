@@ -21,6 +21,7 @@ jobs:
           mkdir -p work && python3 tts-test/input/make.py "$PWD/work"
         env:
           PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+          GEMINI_KEY: ${{ secrets.GEMINI_KEY }}
       - name: commit
         run: |
           mkdir -p tts-test/out && cp work/tts_sample.mp4 work/log.txt tts-test/out/

@@ -36,8 +36,25 @@ def media(i,qs):
                 fn=f'{O}/m{i}.jpg'; open(fn,'wb').write(requests.get(h['largeImageURL'],timeout=60).content); return fn,'photo',q
         except Exception as e: print('img err',q,e)
     return f'{D}/anchor.png','photo','anchor'
-meds=[media(i,s.get('q',[])) for i,s in enumerate(S['segs'])]
-open(f'{O}/log.txt','w').write(json.dumps({'tts':[e for _,_,e in segs],'media':[(k,q) for _,k,q in meds]},ensure_ascii=False))
+GK=os.environ.get('GEMINI_KEY','')
+errs=[]
+def gem(i,prompt):
+    import base64
+    if not GK or not prompt: errs.append('no key' if not GK else 'no prompt'); return None
+    for model in ['gemini-3.1-flash-image-preview','gemini-2.5-flash-image']:
+        try:
+            r=requests.post(f'https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent',headers={'x-goog-api-key':GK,'Content-Type':'application/json'},
+              json={'contents':[{'parts':[{'text':prompt}]}],'generationConfig':{'responseModalities':['IMAGE'],'imageConfig':{'aspectRatio':'1:1'}}},timeout=120)
+            j=r.json()
+            for part in j.get('candidates',[{}])[0].get('content',{}).get('parts',[]):
+                d=part.get('inlineData') or part.get('inline_data')
+                if d: fn=f'{O}/g{i}.png'; open(fn,'wb').write(base64.b64decode(d['data'])); return fn,'ai',model
+            errs.append(f"{model}: {r.status_code} {str(j.get('error',{}).get('message',''))[:150]}")
+        except Exception as e: errs.append(f'{model}: {e}'[:150])
+    return None
+meds=[gem(i,s.get('img')) or media(i,s.get('q',[])) for i,s in enumerate(S['segs'])]
+AI=any(k=='ai' for _,k,_ in meds)
+open(f'{O}/log.txt','w').write(json.dumps({'tts':[e for _,_,e in segs],'media':[(k,q) for _,k,q in meds],'errs':errs},ensure_ascii=False))
 print(open(f'{O}/log.txt').read())
 print('engines',[e for _,_,e in segs],'durs',[round(d,2) for _,d,_ in segs])
 # 2) layers
@@ -53,7 +70,7 @@ for i,s in enumerate(S['segs']):
         parts=[(p[1:],1) if p.startswith('*') else (p,0) for p in ln]
         tw=sum(d.textlength(t,font=ft) for t,_ in parts); x=(W-tw)/2; y=340+k*118
         for t,c in parts: d.text((x,y),t,font=ft,fill=Y if c else 'white'); x+=d.textlength(t,font=ft)
-    d.text((60,1622),('출처 '+s['src']+' · ' if s.get('src') else '')+'자료 영상 Pixabay · AI 낭독',font=f('Medium',22),fill=(85,85,85))
+    d.text((60,1622),('출처 '+s['src']+' · ' if s.get('src') else '')+('AI 생성 이미지 · AI 낭독' if AI else '자료 영상 Pixabay · AI 낭독'),font=f('Medium',22),fill=(85,85,85))
     im.save(f'{O}/t{i}.png')
 # 3) compose
 pad=0.35; starts=[]; t=0

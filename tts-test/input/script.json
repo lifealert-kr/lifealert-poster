@@ -19,7 +19,8 @@
     "korean army",
     "korea military",
     "korean soldiers"
-   ]
+   ],
+   "img": "Realistic news photo: South Korean army soldiers in camouflage uniforms marching in formation on a parade ground, daytime, no text, no logos"
   },
   {
    "lines": [
@@ -35,7 +36,8 @@
    "q": [
     "container ship port",
     "cargo ship"
-   ]
+   ],
+   "img": "Realistic aerial news photo of Busan container port with a large container ship and cranes, no text"
   },
   {
    "lines": [
@@ -52,7 +54,8 @@
     "south korea flag",
     "taegukgi",
     "seoul city"
-   ]
+   ],
+   "img": "Realistic news photo of a South Korean national flag (Taegukgi) waving in front of a modern government building, no people, no text"
   },
   {
    "lines": [
@@ -69,7 +72,8 @@
    "q": [
     "submarine",
     "navy ship"
-   ]
+   ],
+   "img": "Realistic news photo of a military submarine surfacing at sea, no text, no flags"
   }
  ]
 }
