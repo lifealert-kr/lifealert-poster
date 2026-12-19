@@ -1,0 +1,10 @@
+name: photo-test
+on: workflow_dispatch
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -sSL -o p.jpg -w "HTTP %{http_code} SIZE %{size_download}" "https://images.pexels.com/photos/8137313/pexels-photo-8137313.jpeg?auto=compress&cs=tinysrgb&w=1400"
+          echo
+          file p.jpg
