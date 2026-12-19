@@ -1,0 +1,15 @@
+{
+ "publish": true,
+ "post_at": "2026-12-20T06:30:00+09:00",
+ "cat": "생활경보",
+ "date": "12.20",
+ "voice": "ko-KR-SunHiNeural",
+ "rate": "+18%",
+ "segs": [
+  {"lines": [["*오늘 전국 눈"], ["월요일엔 ", "*이것", " 조심"]], "say": "오늘 전국 곳곳 눈, 월요일엔 이것을 조심하세요.", "img": "Realistic news photo of heavy snow falling on a mountain highway in Gangwon, South Korea, cars with headlights, no text", "q": ["snowy highway korea", "heavy snow road"]},
+  {"lines": [["강원 남부 산지"], ["*30센티 이상"]], "src": "매일신문", "say": "강원 남부 산지엔 30센티 이상 눈이 예상됩니다.", "img": "Realistic news photo of deep snow covering a mountain village in South Korea, snow plow truck on road, no text", "q": ["snow mountain village"]},
+  {"lines": [["경북 북동 산지"], ["*최대 15센티"]], "src": "매일신문", "say": "경북 북동 산지도 최대 15센티가 쌓이겠습니다.", "img": "Realistic news photo of snow covered rural road and pine trees in North Gyeongsang South Korea, no text", "q": ["snow pine trees road"]},
+  {"lines": [["월요일 출근길"], ["*빙판길", " 살얼음"]], "src": "국제뉴스", "say": "월요일 아침엔 빙판길과 도로 살얼음을 조심하세요.", "img": "Realistic news photo of icy wet city road at dawn in South Korea with commuters walking carefully, no faces visible, no text", "q": ["icy road morning", "black ice road"]}
+ ],
+ "caption": "오늘 전국 눈, 월요일엔 '이것' 조심\n\n20일 강원 산지 5~20㎝, 강원 남부 산지는 30㎝ 이상 눈이 예상됩니다(매일신문).\n경북 북동 산지 5~15㎝, 경북 중·북부 내륙 2~7㎝, 충북·전북 동부 1~3㎝입니다(매일신문).\n강원 산지엔 시간당 1~3㎝의 습하고 무거운 눈이 내리겠습니다(국제뉴스).\n밤사이 눈·비가 얼어 21일 월요일 출근길 빙판길과 도로 살얼음에 주의해야 합니다(매일신문).\n\n부모님께도 보내드리세요\n\n#생활경보 #오늘의뉴스 #폭설 #대설 #출근길 #빙판길 #날씨\n"
+}
