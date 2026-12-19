@@ -1,0 +1,74 @@
+name: post-test
+on:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: "true = 인스타 실제 게시"
+        default: "false"
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install -q opencv-python-headless pillow numpy requests
+          npm pack pretendard >/dev/null && tar xzf pretendard-*.tgz
+          cp package/dist/public/static/Pretendard-{ExtraBold,Bold,Medium}.otf template/
+          curl -sSL -o template/photo.jpg "https://images.pexels.com/photos/8137313/pexels-photo-8137313.jpeg?auto=compress&cs=tinysrgb&w=1400"
+      - name: render
+        run: |
+          cat > template/test.json <<'EOF'
+          {
+           "source": "한국소비자원·공정위 · 2026.12.16 발표",
+           "photo": "photo.jpg",
+           "blur": [],
+           "hook": ["배터리 화재 신고", "올해만 318건"],
+           "mark": "318건",
+           "fact": {"title": "무슨 일이야?", "num": "318", "unit": "건", "l1": "올해 9월까지 배터리 기기 화재 신고", "l2": "작년 1년 316건을 벌써 넘음", "mark": "과열·폭발이 63%"},
+           "compare": {"title": "어디서 제일 많이 나?", "items": [["보조배터리", 50.9], ["휴대전화", 25.6], ["무선 이어폰", 6.5]], "unit": "%", "mark": "절반이 보조배터리"},
+           "todo": {"title": "이것만 지키세요", "items": [["지하철·버스·비행기 타기 전", "반입 기준 확인"], ["단자 덮어서", "보관하기"], ["뜨겁거나 부풀면", "바로 사용 중지"]]}
+          }
+          EOF
+          python3 template/render.py template/test.json out.mp4
+          ls -la out.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video
+          path: out.mp4
+      - name: post
+        if: ${{ inputs.publish == 'true' }}
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: |
+          cat > caption.txt <<'EOF'
+          배터리 달린 기기 화재 신고, 올해 9월까지 318건으로 작년 1년(316건)을 벌써 넘었어요.
+
+          ✅ 지하철·버스·비행기 타기 전 반입 기준 확인
+          ✅ 단자 덮어서 보관하기
+          ✅ 뜨겁거나 부풀면 바로 사용 중지
+
+          출처: 한국소비자원·공정거래위원회 (2026.12.16)
+          부모님께 꼭 보내드리세요
+
+          #생활경보 #보조배터리 #배터리화재 #생활정보
+          EOF
+          sed -i 's/^          //' caption.txt
+          python3 - <<'EOF'
+          import os, time, requests
+          T=os.environ["IG_TOKEN"]; IG="17841455234509730"; G="https://graph.facebook.com/v21.0"
+          cap=open("caption.txt").read().strip()
+          r=requests.post(f"{G}/{IG}/media",data={"media_type":"REELS","upload_type":"resumable","caption":cap,"share_to_feed":"true","access_token":T}).json()
+          print("container",{k:v for k,v in r.items() if k!="uri"})
+          cid=r["id"]; sz=os.path.getsize("out.mp4")
+          u=requests.post(r["uri"],headers={"Authorization":"OAuth "+T,"offset":"0","file_size":str(sz)},data=open("out.mp4","rb")).json()
+          print("upload",u)
+          for i in range(40):
+              s=requests.get(f"{G}/{cid}",params={"fields":"status_code,status","access_token":T}).json(); print("status",s)
+              if s.get("status_code")=="FINISHED": break
+              if s.get("status_code")=="ERROR": raise SystemExit(1)
+              time.sleep(10)
+          p=requests.post(f"{G}/{IG}/media_publish",data={"creation_id":cid,"access_token":T}).json(); print("publish",p)
+          if "id" not in p: raise SystemExit(1)
+          EOF
