@@ -49,7 +49,7 @@ jobs:
           python3 template/render.py template/cur.json out.mp4
           git config user.name lifealert-bot && git config user.email tjpicknow@gmail.com
           N=$(basename "$F" .json).mp4
-          mkdir -p /tmp/m && cp out.mp4 /tmp/m/$N && cd /tmp/m && git init -q && git checkout -qb media && git add $N && git commit -qm "$N" && git push -fq "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" media && cd - >/dev/null
+          rm -rf /tmp/m && mkdir -p /tmp/m && cp out.mp4 /tmp/m/$N && (cd /tmp/m && git init -q && git checkout -qb media && git add $N && git -c user.name=lifealert-bot -c user.email=tjpicknow@gmail.com commit -qm "$N" && git push -fq "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" media)
           export VIDEO_URL="https://raw.githubusercontent.com/${{ github.repository }}/media/$N"; sleep 5; curl -sI "$VIDEO_URL" | grep -iE "^HTTP|content-type|content-length"
           python3 scripts/post.py out.mp4 caption.txt "$(cat music)" | tee post.log
           git pull -q --rebase origin main || true
