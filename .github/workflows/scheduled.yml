@@ -1,0 +1,53 @@
+name: scheduled
+on:
+  schedule:
+    - cron: "0 12 * * *"   # 21:00 KST
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: scheduled
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: due
+        id: due
+        run: |
+          python3 - <<'PY'
+          import json,glob,os,datetime
+          now=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9)))
+          done=set(open("posted.txt").read().split()) if os.path.exists("posted.txt") else set()
+          due=[]
+          for f in sorted(glob.glob("queue/*.json")):
+              S=json.load(open(f))
+              at=datetime.datetime.fromisoformat(S.get("post_at","2099-01-01T00:00:00+09:00"))
+              if S.get("publish") and f not in done and at<=now<=at+datetime.timedelta(hours=3): due.append(f)
+          print("now",now,"due",due)
+          open(os.environ["GITHUB_OUTPUT"],"a").write("file="+(due[0] if due else "")+"\n")
+          PY
+      - name: tools
+        if: steps.due.outputs.file != ''
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install -q opencv-python-headless pillow numpy requests
+          npm pack pretendard >/dev/null && tar xzf pretendard-*.tgz
+          cp package/dist/public/static/Pretendard-{ExtraBold,Bold,Medium}.otf template/
+      - name: render-and-post
+        if: steps.due.outputs.file != ''
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          F: ${{ steps.due.outputs.file }}
+        run: |
+          python3 - "$F" <<'PY'
+          import json,sys,subprocess
+          S=json.load(open(sys.argv[1]))
+          subprocess.run(["curl","-sSL","-o","template/photo.jpg",S["photo_url"]],check=True)
+          S["photo"]="photo.jpg"; json.dump(S,open("template/cur.json","w"),ensure_ascii=False)
+          open("caption.txt","w").write(S["caption"]); open("music","w").write(S.get("music",""))
+          PY
+          python3 template/render.py template/cur.json out.mp4
+          python3 scripts/post.py out.mp4 caption.txt "$(cat music)" | tee post.log
+          git config user.name lifealert-bot && git config user.email tjpicknow@gmail.com
+          git pull -q --rebase origin main || true
+          echo "$F" >> posted.txt && git add posted.txt && git commit -qm "posted $F" && git push -q origin HEAD:main

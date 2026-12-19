@@ -1,4 +1,4 @@
-name: post
+name: preview
 on:
   push:
     paths: ["queue/*.json"]
@@ -31,7 +31,7 @@ jobs:
           open("flags","w").write(("1" if S.get("publish") else "0")+"\n"+S.get("music",""))
           PY
             python3 template/render.py template/cur.json out.mp4 && ls -la out.mp4
-            if [ "$(head -1 flags)" = "1" ]; then python3 scripts/post.py out.mp4 caption.txt "$(sed -n 2p flags)"; else DRY=1 python3 scripts/post.py out.mp4 caption.txt "$(sed -n 2p flags)"; fi
+            DRY=1 python3 scripts/post.py out.mp4 caption.txt "$(sed -n 2p flags)"  # push 때는 미리보기만, 게시는 scheduled.yml
           done
       - name: preview
         if: always()
