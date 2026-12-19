@@ -47,7 +47,10 @@ jobs:
           open("caption.txt","w").write(S["caption"]); open("music","w").write(S.get("music",""))
           PY
           python3 template/render.py template/cur.json out.mp4
-          python3 scripts/post.py out.mp4 caption.txt "$(cat music)" | tee post.log
           git config user.name lifealert-bot && git config user.email tjpicknow@gmail.com
+          N=$(basename "$F" .json).mp4
+          mkdir -p /tmp/m && cp out.mp4 /tmp/m/$N && cd /tmp/m && git init -q && git checkout -qb media && git add $N && git commit -qm "$N" && git push -fq "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" media && cd - >/dev/null
+          export VIDEO_URL="https://raw.githubusercontent.com/${{ github.repository }}/media/$N"; sleep 5; curl -sI "$VIDEO_URL" | grep -iE "^HTTP|content-type|content-length"
+          python3 scripts/post.py out.mp4 caption.txt "$(cat music)" | tee post.log
           git pull -q --rebase origin main || true
           echo "$F" >> posted.txt && git add posted.txt && git commit -qm "posted $F" && git push -q origin HEAD:main
