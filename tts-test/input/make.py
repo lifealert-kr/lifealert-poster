@@ -23,6 +23,7 @@ def media(i,qs):
         try:
             r=requests.get('https://pixabay.com/api/videos/',params={'key':K,'q':q,'safesearch':'true','per_page':5},timeout=20).json()
             for h in r.get('hits',[]):
+                if not any(w in h.get('tags','').lower() for w in q.lower().split()): continue
                 v=h['videos'].get('medium') or h['videos'].get('small')
                 if v and v.get('url'):
                     fn=f'{O}/m{i}.mp4'; open(fn,'wb').write(requests.get(v['url'],timeout=60).content); return fn,'video',q
@@ -31,6 +32,7 @@ def media(i,qs):
         try:
             r=requests.get('https://pixabay.com/api/',params={'key':K,'q':q,'image_type':'photo','safesearch':'true','per_page':5},timeout=20).json()
             for h in r.get('hits',[]):
+                if not any(w in h.get('tags','').lower() for w in q.lower().split()): continue
                 fn=f'{O}/m{i}.jpg'; open(fn,'wb').write(requests.get(h['largeImageURL'],timeout=60).content); return fn,'photo',q
         except Exception as e: print('img err',q,e)
     return f'{D}/anchor.png','photo','anchor'
@@ -51,8 +53,7 @@ for i,s in enumerate(S['segs']):
         parts=[(p[1:],1) if p.startswith('*') else (p,0) for p in ln]
         tw=sum(d.textlength(t,font=ft) for t,_ in parts); x=(W-tw)/2; y=340+k*118
         for t,c in parts: d.text((x,y),t,font=ft,fill=Y if c else 'white'); x+=d.textlength(t,font=ft)
-    if s.get('src'): d.text((W/2,595),'출처 '+s['src'],font=f('Medium',30),fill=(150,150,150),anchor='mm')
-    d.text((60,1625),'자료 영상: Pixabay · 음성은 AI 낭독',font=f('Medium',26),fill=(110,110,110))
+    d.text((60,1622),('출처 '+s['src']+' · ' if s.get('src') else '')+'자료 영상 Pixabay · AI 낭독',font=f('Medium',22),fill=(85,85,85))
     im.save(f'{O}/t{i}.png')
 # 3) compose
 pad=0.35; starts=[]; t=0
