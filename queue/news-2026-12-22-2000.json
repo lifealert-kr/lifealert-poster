@@ -1,0 +1,73 @@
+{
+ "publish": true,
+ "post_at": "2026-12-22T20:00:00+09:00",
+ "cat": "경제",
+ "date": "12.22",
+ "voice": "ko-KR-SunHiNeural",
+ "rate": "+18%",
+ "share_img": true,
+ "segs": [
+  {
+   "lines": [
+    [
+     "한국은행 직원들"
+    ],
+    [
+     "*파업까지 말하는 이유"
+    ]
+   ],
+   "say": "한국은행 직원들이 파업까지 거론하는 이유가 있습니다.",
+   "img": "Realistic photo of a grand stone central bank building in Seoul on a cloudy winter day, no readable text, no people",
+   "q": [
+    "central bank building"
+   ]
+  },
+  {
+   "lines": [
+    [
+     "본점 서울 밖으로"
+    ],
+    [
+     "*이전 검토"
+    ]
+   ],
+   "say": "정부가 한국은행 본점을 서울 밖으로 옮기는 방안을 검토 중입니다.",
+   "img": "",
+   "q": [],
+   "src": "코리아타임스"
+  },
+  {
+   "lines": [
+    [
+     "16년 만에"
+    ],
+    [
+     "*본점 로비 시위"
+    ]
+   ],
+   "say": "직원 약 300명이 16년 만에 본점 로비에서 시위를 벌였습니다.",
+   "img": "Realistic photo of a marble bank lobby with rows of white funeral wreaths along the floor, no people, no readable text",
+   "q": [
+    "bank lobby wreaths"
+   ],
+   "src": "코리아타임스",
+   "photo": "assets/12-22-2000-2.jpg",
+   "credit": "자료 사진 Pexels"
+  },
+  {
+   "lines": [
+    [
+     "노조는"
+    ],
+    [
+     "*파업 찬반투표 예고"
+    ]
+   ],
+   "say": "노조는 파업 찬반투표를 예고했고, 총재도 독립성 우려를 밝혔습니다.",
+   "img": "",
+   "q": [],
+   "src": "코리아타임스"
+  }
+ ],
+ "caption": "한국은행 직원들이 파업까지 말하는 이유?\n\n정부가 한국은행 본점을 서울 밖으로 옮기는 방안을 검토하자 노조와 직원, 전·현직 총재까지 반대에 나섰습니다(코리아타임스).\n직원 약 300명이 16년 만에 처음으로 본점 로비에서 시위를 벌였습니다(코리아타임스).\n노조는 \"협의 없는 이전\"이라며 파업 찬반투표를 예고했습니다(코리아타임스).\n신현송 총재는 이전이 한국은행 독립성과 국제 신뢰를 해칠 수 있다고 직원들에게 밝혔습니다(코리아타임스).\n\n부모님께도 보내드리세요\n\n#생활경보 #오늘의뉴스 #외신 #한국은행 #본점이전 #파업\n"
+}
