@@ -3,3 +3,4 @@ queue/2026-12-19-2110.json
 queue/news-2026-12-20-0630.json
 queue/news-2026-12-20-1215.json
 queue/news-2026-12-21-0600.json
+queue/news-2026-12-21-0800.json
