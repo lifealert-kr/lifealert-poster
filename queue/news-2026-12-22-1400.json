@@ -1,0 +1,76 @@
+{
+ "publish": true,
+ "post_at": "2026-12-22T14:00:00+09:00",
+ "cat": "사회",
+ "date": "12.22",
+ "voice": "ko-KR-SunHiNeural",
+ "rate": "+18%",
+ "share_img": true,
+ "segs": [
+  {
+   "lines": [
+    [
+     "CNN이 놀란"
+    ],
+    [
+     "한국 식당의 ",
+     "*이 규칙"
+    ]
+   ],
+   "say": "CNN이 놀란 한국 식당의 규칙이 있습니다.",
+   "img": "Realistic photo of a small live music bar in Seoul at night with a band on a dim stage seen from behind the crowd, no faces, no readable text",
+   "q": [
+    "live music bar"
+   ],
+   "photo": "assets/12-22-1400-1.jpg",
+   "credit": "자료 사진 Pexels"
+  },
+  {
+   "lines": [
+    [
+     "식당에서는"
+    ],
+    [
+     "*춤추면 불법"
+    ]
+   ],
+   "say": "식품위생법상 일반음식점에서 손님이 춤을 추면 안 됩니다.",
+   "img": "",
+   "q": [],
+   "src": "CNN"
+  },
+  {
+   "lines": [
+    [
+     "라이브 공연장도"
+    ],
+    [
+     "*영업정지 당해"
+    ]
+   ],
+   "say": "이 규정 때문에 부산의 한 라이브 공연장이 문을 닫기도 했습니다.",
+   "img": "Realistic photo of a closed small music venue door in a South Korean alley at night, no readable text, no faces",
+   "q": [
+    "closed bar door night"
+   ],
+   "src": "코리아타임스",
+   "photo": "assets/12-22-1400-2.jpg",
+   "credit": "자료 사진 Pexels"
+  },
+  {
+   "lines": [
+    [
+     "정부는 이제"
+    ],
+    [
+     "*춤 허용 검토"
+    ]
+   ],
+   "say": "정부는 식당에서 자유롭게 춤출 수 있게 하는 방안을 검토 중입니다.",
+   "img": "",
+   "q": [],
+   "src": "CNN"
+  }
+ ],
+ "caption": "CNN이 놀란 한국 식당의 이 규칙?\n\nCNN은 K팝의 나라 한국에서 식당에서는 춤을 출 수 없다는 사실을 영화 '풋루즈'에 빗대 소개했습니다(CNN).\n식품위생법상 일반음식점으로 등록된 곳에서는 손님이 춤을 추는 게 허용되지 않습니다(CNN).\n이 규정으로 부산의 한 라이브 공연장이 문을 닫기도 했습니다(코리아타임스).\n정부는 식당에서 자유롭게 춤출 수 있도록 하는 법 개정을 검토하고 있습니다(CNN).\n\n부모님께도 보내드리세요\n\n#생활경보 #오늘의뉴스 #외신 #CNN #춤금지 #식품위생법\n"
+}
