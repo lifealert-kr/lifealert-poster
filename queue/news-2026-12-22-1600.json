@@ -1,0 +1,76 @@
+{
+ "publish": true,
+ "post_at": "2026-12-22T16:00:00+09:00",
+ "cat": "사회",
+ "date": "12.22",
+ "voice": "ko-KR-SunHiNeural",
+ "rate": "+18%",
+ "share_img": true,
+ "segs": [
+  {
+   "lines": [
+    [
+     "외신이 주목한"
+    ],
+    [
+     "*휴전선 지키는 이것"
+    ]
+   ],
+   "say": "외신이 주목한, 앞으로 휴전선을 지킬 존재가 있습니다.",
+   "img": "Realistic photo of a four-legged robot standing on a snowy hill near a barbed-wire border fence in South Korea at dawn, no readable text, no people",
+   "q": [
+    "robot dog snow"
+   ],
+   "photo": "assets/12-22-1600-1.jpg",
+   "credit": "자료 사진 Pexels"
+  },
+  {
+   "lines": [
+    [
+     "정체는 ",
+     "*AI·드론·로봇"
+    ],
+    [
+     "네 발 로봇도 검토"
+    ]
+   ],
+   "say": "AI와 드론, 네 발 로봇이 최전방 경계를 맡는 방안입니다.",
+   "img": "",
+   "q": [],
+   "src": "CNA"
+  },
+  {
+   "lines": [
+    [
+     "현역 병력 6년 새"
+    ],
+    [
+     "*20% 감소"
+    ]
+   ],
+   "say": "현역 병력은 6년 새 약 56만 명에서 45만 명으로 줄었습니다.",
+   "img": "Realistic photo of an empty military guard post on a misty South Korean mountain ridge, no people, no readable text",
+   "q": [
+    "guard post mountain"
+   ],
+   "src": "CNA",
+   "photo": "assets/12-22-1600-2.jpg",
+   "credit": "자료 사진 Pexels"
+  },
+  {
+   "lines": [
+    [
+     "최전방 병력"
+    ],
+    [
+     "*2040년 6천명으로"
+    ]
+   ],
+   "say": "군은 최전방 병력을 2만 2천 명에서 2040년 6천 명으로 줄일 계획입니다.",
+   "img": "",
+   "q": [],
+   "src": "CNA"
+  }
+ ],
+ "caption": "외신이 주목한, 휴전선 지키는 이것?\n\n싱가포르 CNA는 한국군이 AI·드론·로봇에 최전방 경계를 맡기는 방안을 검토 중이라고 보도했습니다(CNA).\n현역 병력은 2019년 약 56만 명에서 2025년 7월 약 45만 명으로 20% 줄었습니다(CNA).\n군은 최전방 초소 병력을 2만 2천 명에서 2040년까지 약 6천 명으로 줄일 계획입니다(CNA).\n지뢰가 남아 있는 비무장지대 위험 임무에는 네 발 로봇 투입도 검토되고 있습니다(CNA).\n\n부모님께도 보내드리세요\n\n#생활경보 #오늘의뉴스 #외신 #휴전선 #국방 #로봇\n"
+}
