@@ -1,0 +1,75 @@
+{
+ "publish": true,
+ "post_at": "2026-12-22T18:00:00+09:00",
+ "cat": "정치",
+ "date": "12.22",
+ "voice": "ko-KR-SunHiNeural",
+ "rate": "+18%",
+ "share_img": true,
+ "segs": [
+  {
+   "lines": [
+    [
+     "트럼프 철수 카드"
+    ],
+    [
+     "*미 의회가 막는 이유"
+    ]
+   ],
+   "say": "트럼프의 주한미군 철수 카드, 미국 의회가 막으려는 이유가 있습니다.",
+   "img": "Realistic photo of the US Capitol building at dusk, no people, no readable text",
+   "q": [
+    "us capitol"
+   ],
+   "photo": "assets/12-22-1800-1.jpg",
+   "credit": "자료 사진 Pexels"
+  },
+  {
+   "lines": [
+    [
+     "국방수권법안에"
+    ],
+    [
+     "*2만8500명 하한선"
+    ]
+   ],
+   "say": "의회 국방수권법안은 주한미군을 2만 8,500명 아래로 줄이는 데 예산을 못 쓰게 했습니다.",
+   "img": "",
+   "q": [],
+   "src": "디펜스포스트"
+  },
+  {
+   "lines": [
+    [
+     "전작권 전환도"
+    ],
+    [
+     "*의회 감독 강화"
+    ]
+   ],
+   "say": "전시작전통제권 전환에도 의회 감독을 강화하는 내용이 담겼습니다.",
+   "img": "Realistic photo of a US military base gate in South Korea with flags from a distance, no faces, no readable text",
+   "q": [
+    "military base korea"
+   ],
+   "src": "코리아타임스",
+   "photo": "assets/12-22-1800-2.jpg",
+   "credit": "자료 사진 Pexels"
+  },
+  {
+   "lines": [
+    [
+     "다만 법안 처리는"
+    ],
+    [
+     "*지연되는 중"
+    ]
+   ],
+   "say": "다만 이란 전쟁을 둘러싼 의회 갈등으로 법안 처리가 늦어지고 있습니다.",
+   "img": "",
+   "q": [],
+   "src": "SBS"
+  }
+ ],
+ "caption": "트럼프의 주한미군 철수 카드, 미 의회가 막는 이유?\n\n미국 의회의 2027회계연도 국방수권법안에는 주한미군을 약 2만 8,500명 아래로 줄이는 데 국방 예산을 쓰지 못하게 하는 조항이 들어 있습니다(디펜스포스트).\n전시작전통제권 전환에 대해서도 의회 감독을 강화하는 내용이 담겼습니다(코리아타임스).\n다만 이란 전쟁을 둘러싼 의회 내 갈등으로 법안 처리가 늦어지고 있습니다(SBS).\n\n부모님께도 보내드리세요\n\n#생활경보 #오늘의뉴스 #외신 #주한미군 #국방수권법 #한미동맹\n"
+}
