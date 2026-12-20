@@ -56,7 +56,11 @@ def own(s):
     p=s.get('photo')
     if p and os.path.exists(os.path.join(os.path.dirname(D),p)): return os.path.join(os.path.dirname(D),p),'own',s.get('credit','자료 사진')
     return None
-meds=[own(s) or gem(i,s.get('img')) or media(i,s.get('q',[])) for i,s in enumerate(S['segs'])]
+meds=[]
+for i,s in enumerate(S['segs']):
+    # share_img: 2장면당 그림 1장(홀수 장면은 앞 장면 그림 재사용) — 그림 비용 절반
+    if S.get('share_img') and i%2==1 and not s.get('photo'): meds.append(meds[i-1]); continue
+    meds.append(own(s) or gem(i,s.get('img')) or media(i,s.get('q',[])))
 AI=any(k=='ai' for _,k,_ in meds)
 open(f'{O}/log.txt','w').write(json.dumps({'tts':[e for _,_,e in segs],'media':[(k,q) for _,k,q in meds],'errs':errs},ensure_ascii=False))
 print(open(f'{O}/log.txt').read())
