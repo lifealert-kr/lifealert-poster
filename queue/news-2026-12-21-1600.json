@@ -1,0 +1,76 @@
+{
+ "publish": true,
+ "post_at": "2026-12-21T16:00:00+09:00",
+ "cat": "생활경보",
+ "date": "12.21",
+ "voice": "ko-KR-SunHiNeural",
+ "rate": "+18%",
+ "share_img": true,
+ "segs": [
+  {
+   "lines": [
+    [
+     "해킹범 형량 2배"
+    ],
+    [
+     "정부가 ",
+     "*칼 뺀 이유"
+    ]
+   ],
+   "say": "해킹범 형량을 두 배로 올립니다. 정부가 칼을 뺀 이유가 있습니다.",
+   "img": "Realistic photo of a dark cybersecurity operations center with glowing monitors in South Korea, no readable text, no faces",
+   "q": [
+    "cyber security center"
+   ],
+   "photo": "assets/12-21-1600-1.jpg",
+   "credit": "자료 사진 Pexels"
+  },
+  {
+   "lines": [
+    [
+     "올해 유출 신고"
+    ],
+    [
+     "*1508건 3배 폭증"
+    ]
+   ],
+   "say": "올해 1월부터 11월까지 개인정보 유출 신고가 1,508건, 작년의 세 배가 넘습니다.",
+   "img": "",
+   "q": [],
+   "src": "로이터"
+  },
+  {
+   "lines": [
+    [
+     "일반 해킹 최고형"
+    ],
+    [
+     "*5년에서 10년으로"
+    ]
+   ],
+   "say": "일반 해킹 최고 형량을 5년에서 10년으로 두 배 올립니다.",
+   "img": "Realistic photo of a judge's gavel on a wooden desk in a South Korean courtroom, no readable text, no faces",
+   "q": [
+    "court gavel"
+   ],
+   "src": "로이터",
+   "photo": "assets/12-21-1600-2.jpg",
+   "credit": "자료 사진 Pexels"
+  },
+  {
+   "lines": [
+    [
+     "기반시설 공격은"
+    ],
+    [
+     "*최대 징역 20년"
+    ]
+   ],
+   "say": "국가 기반시설을 노린 해킹은 최대 20년형까지 추진합니다.",
+   "img": "",
+   "q": [],
+   "src": "로이터"
+  }
+ ],
+ "caption": "해킹범 형량 두 배, 정부가 칼 뺀 이유?\n\n로이터에 따르면 한국 정부는 해킹 범죄의 최고 형량을 두 배로 올리고 사이버 수사를 강화할 계획입니다(로이터).\n올해 1~11월 개인정보 유출 신고는 1,508건으로 작년 447건의 세 배가 넘었습니다(로이터).\n일반 해킹 최고형은 5년에서 10년으로, 국가 기반시설 공격은 최대 20년형이 추진됩니다(로이터).\n해킹 도구를 만들거나 팔고 빌려주는 행위에도 처벌이 생깁니다(로이터).\n\n부모님께도 보내드리세요\n\n#생활경보 #오늘의뉴스 #외신 #해킹 #개인정보유출 #로이터\n"
+}
