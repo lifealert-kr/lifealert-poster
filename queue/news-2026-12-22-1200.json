@@ -1,0 +1,75 @@
+{
+ "publish": true,
+ "post_at": "2026-12-22T12:00:00+09:00",
+ "cat": "경제",
+ "date": "12.22",
+ "voice": "ko-KR-SunHiNeural",
+ "rate": "+18%",
+ "share_img": true,
+ "segs": [
+  {
+   "lines": [
+    [
+     "LG 배터리 공장"
+    ],
+    [
+     "*전 세계 멈춘 이유"
+    ]
+   ],
+   "say": "LG 배터리 공장이 전 세계에서 한꺼번에 멈춘 이유가 있습니다.",
+   "img": "Realistic photo of a quiet battery factory production line with robotic arms stopped, dim light, no people, no readable text",
+   "q": [
+    "battery factory"
+   ],
+   "photo": "assets/12-22-1200-1.jpg",
+   "credit": "자료 사진 Pexels"
+  },
+  {
+   "lines": [
+    [
+     "해킹 감지 직후"
+    ],
+    [
+     "*공장 15곳 중단"
+    ]
+   ],
+   "say": "12월 6일 사이버 공격이 감지되자 전 세계 공장 15곳을 모두 멈췄습니다.",
+   "src": "알자지라",
+   "img": "",
+   "q": []
+  },
+  {
+   "lines": [
+    [
+     "연매출 32% 규모"
+    ],
+    [
+     "*생산 한꺼번에 정지"
+    ]
+   ],
+   "say": "멈춘 생산은 연매출의 32%, 약 7조 6천억 원 규모입니다.",
+   "src": "회사 공시",
+   "img": "Realistic photo of a stock market screen showing a falling red line chart, blurred, no readable text",
+   "q": [
+    "stock chart falling"
+   ],
+   "photo": "assets/12-22-1200-2.jpg",
+   "credit": "자료 사진 Pexels"
+  },
+  {
+   "lines": [
+    [
+     "다음 날부터"
+    ],
+    [
+     "*순차 재가동"
+    ]
+   ],
+   "say": "다음 날부터 공장을 다시 돌렸지만, 주가는 한때 5.5% 떨어졌습니다.",
+   "src": "알자지라",
+   "img": "",
+   "q": []
+  }
+ ],
+ "caption": "LG 배터리 공장이 전 세계에서 한꺼번에 멈춘 이유?\n\n알자지라 등 외신은 LG에너지솔루션이 12월 6일 새벽 외부 사이버 공격을 감지하고 오창을 포함한 전 세계 공장 15곳의 생산을 멈췄다고 보도했습니다(알자지라).\n회사는 피해 확산을 막으려고 네트워크를 먼저 차단했습니다(코리아타임스).\n멈춘 생산은 연매출의 약 32%, 7조 6천억 원 규모로 공시됐습니다(회사 공시).\n다음 날부터 공장을 순차적으로 다시 돌렸고, 주가는 한때 5.5% 떨어졌습니다(인베스팅라이브).\n\n부모님께도 보내드리세요\n\n#생활경보 #오늘의뉴스 #외신 #LG에너지솔루션 #사이버공격 #배터리\n"
+}
