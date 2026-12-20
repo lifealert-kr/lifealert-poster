@@ -1,0 +1,76 @@
+{
+ "publish": true,
+ "post_at": "2026-12-21T18:00:00+09:00",
+ "cat": "경제",
+ "date": "12.21",
+ "voice": "ko-KR-SunHiNeural",
+ "rate": "+18%",
+ "segs": [
+  {
+   "lines": [
+    [
+     "종부세 고지서"
+    ],
+    [
+     "*4년 만에 최다 이유"
+    ]
+   ],
+   "say": "종부세 고지서가 4년 만에 가장 많이 날아온 이유가 있습니다.",
+   "img": "Realistic photo of a tax notice envelope on a wooden table in a South Korean apartment, no readable text",
+   "q": [
+    "tax bill envelope"
+   ]
+  },
+  {
+   "lines": [
+    [
+     "고지 대상 ",
+     "*73만명"
+    ],
+    [
+     "1년 새 ",
+     "*19만명 증가"
+    ]
+   ],
+   "say": "올해 주택분 종부세 고지 대상은 73만 명, 1년 새 19만 명 늘었습니다.",
+   "img": "Realistic photo of rows of high-rise apartment buildings in Seoul at dusk, no readable text",
+   "q": [
+    "seoul apartments"
+   ],
+   "src": "연합뉴스"
+  },
+  {
+   "lines": [
+    [
+     "서울 공시가격"
+    ],
+    [
+     "*18.6% 상승"
+    ]
+   ],
+   "say": "서울 공동주택 공시가격이 18.6% 오른 영향입니다.",
+   "img": "Realistic photo of a real estate agency window in Seoul with blurred listings, no readable text, no faces",
+   "q": [
+    "real estate agency"
+   ],
+   "src": "연합뉴스"
+  },
+  {
+   "lines": [
+    [
+     "1주택자 평균도"
+    ],
+    [
+     "*159만원"
+    ]
+   ],
+   "say": "1세대 1주택자 평균 세액도 159만 원으로 2021년보다 높습니다.",
+   "img": "Realistic photo of a calculator and Korean won banknotes on a table, soft light, no readable text",
+   "q": [
+    "calculator money"
+   ],
+   "src": "세계일보"
+  }
+ ],
+ "caption": "종부세 고지서가 4년 만에 가장 많이 날아온 이유?\n\n올해 주택분 종부세 고지 대상은 약 73만 명으로 작년보다 19만 명(34.5%) 늘었습니다. 인원·세액 모두 2022년 이후 최대입니다(연합뉴스).\n서울 공동주택 공시가격이 18.6% 오른 영향으로, 서울만 45만 9천 명이 고지를 받았습니다(연합뉴스).\n재경부는 \"제도에 큰 변화가 없었고 시장 요인 때문\"이라고 밝혔습니다(연합뉴스).\n1세대 1주택자 평균 세액도 159만 원으로 집값이 급등했던 2021년보다 높습니다(세계일보).\n\n부모님께도 보내드리세요\n\n#생활경보 #오늘의뉴스 #종부세 #종합부동산세 #공시가격 #부동산\n"
+}

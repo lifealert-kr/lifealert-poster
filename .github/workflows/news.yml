@@ -2,8 +2,13 @@ name: news
 # queue/news-YYYY-MM-DD-HHMM.json 을 post_at(KST)에 게시. push 하면 미리보기만 만듦(게시 X).
 on:
   schedule:
-    - cron: "10 21 * * *"   # 06:10 KST 시작 → 06:30까지 대기 후 게시
-    - cron: "55 2 * * *"    # 11:55 KST 시작 → 12:15까지 대기 후 게시
+    - cron: "35 20 * * *"   # 05:35 KST → 06:00 게시
+    - cron: "35 22 * * *"   # 07:35 KST → 08:00 게시
+    - cron: "35 2 * * *"    # 11:35 KST → 12:00 게시(실시간)
+    - cron: "35 4 * * *"    # 13:35 KST → 14:00 게시
+    - cron: "35 6 * * *"    # 15:35 KST → 16:00 게시
+    - cron: "35 8 * * *"    # 17:35 KST → 18:00 게시
+    - cron: "35 10 * * *"   # 19:35 KST → 20:00 게시
   push:
     paths: ["queue/news-*.json"]
   workflow_dispatch:
@@ -32,7 +37,7 @@ jobs:
           else:
               for c in sorted(glob.glob("queue/news-*.json")):
                   S=json.load(open(c)); at=datetime.datetime.fromisoformat(S["post_at"])
-                  if S.get("publish") and c not in done and at-datetime.timedelta(minutes=40)<=now<=at+datetime.timedelta(hours=3): f=c; mode="post"; break
+                  if S.get("publish") and c not in done and at-datetime.timedelta(minutes=40)<=now<=at+datetime.timedelta(minutes=90): f=c; mode="post"; break
           print("now",now,"file",f,"mode",mode)
           open(os.environ["GITHUB_OUTPUT"],"a").write(f"file={f}\nmode={mode}\n")
           PY

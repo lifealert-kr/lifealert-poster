@@ -1,0 +1,76 @@
+{
+ "publish": true,
+ "post_at": "2026-12-22T08:00:00+09:00",
+ "cat": "연예",
+ "date": "12.22",
+ "voice": "ko-KR-SunHiNeural",
+ "rate": "+18%",
+ "segs": [
+  {
+   "lines": [
+    [
+     "전 세계 그룹 최초"
+    ],
+    [
+     "BTS가 해낸 ",
+     "*이것"
+    ]
+   ],
+   "say": "전 세계 그룹 중 처음으로 BTS가 해낸 일이 있습니다.",
+   "img": "Realistic photo of a huge stadium concert crowd waving purple light sticks at night, seen from behind, no faces, no readable text",
+   "q": [
+    "concert crowd purple"
+   ]
+  },
+  {
+   "lines": [
+    [
+     "스포티파이 한 해"
+    ],
+    [
+     "*100억 회 돌파"
+    ]
+   ],
+   "say": "스포티파이에서 한 해 재생 100억 회를 넘긴 첫 그룹이 됐습니다.",
+   "img": "Realistic photo of a smartphone showing a music streaming player with play button, generic interface, no logos, no readable text",
+   "q": [
+    "music streaming phone"
+   ],
+   "src": "스타뉴스"
+  },
+  {
+   "lines": [
+    [
+     "작년 45억 회에서"
+    ],
+    [
+     "*122% 증가"
+    ]
+   ],
+   "say": "작년 45억 회에서 122% 늘었습니다.",
+   "img": "Realistic photo of headphones on a desk with soft purple lighting, no readable text",
+   "q": [
+    "headphones purple"
+   ],
+   "src": "스타뉴스"
+  },
+  {
+   "lines": [
+    [
+     "견인한 앨범은"
+    ],
+    [
+     "정규 5집 ",
+     "*아리랑"
+    ]
+   ],
+   "say": "3월 낸 정규 5집 아리랑이 50억 회 넘게 재생됐습니다.",
+   "img": "Realistic photo of a vinyl record spinning on a turntable in warm light, no readable text",
+   "q": [
+    "vinyl record turntable"
+   ],
+   "src": "스타뉴스"
+  }
+ ],
+ "caption": "전 세계 그룹 최초로 BTS가 해낸 이것?\n\n방탄소년단이 스포티파이에서 한 해 100억 스트리밍을 넘긴 세계 최초의 그룹이 됐습니다(빅히트 뮤직 발표, 10월 16일 기준).\n테일러 스위프트·배드 버니 등 솔로 가수만 넘었던 기록입니다(스타뉴스).\n작년 45억 회에서 122% 늘었고, 3월 발매한 정규 5집 '아리랑'이 50억 회 넘게 재생돼 기록을 이끌었습니다(스타뉴스).\n\n부모님께도 보내드리세요\n\n#생활경보 #오늘의뉴스 #BTS #방탄소년단 #스포티파이 #아리랑\n"
+}
