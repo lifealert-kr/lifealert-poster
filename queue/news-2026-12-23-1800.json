@@ -1,0 +1,76 @@
+{
+ "publish": true,
+ "post_at": "2026-12-23T18:00:00+09:00",
+ "cat": "사회",
+ "date": "12.23",
+ "voice": "ko-KR-SunHiNeural",
+ "rate": "+18%",
+ "segs": [
+  {
+   "lines": [
+    [
+     "시험 중 쓰기만 해도"
+    ],
+    [
+     "수능 ",
+     "*2년 날리는 이것"
+    ]
+   ],
+   "say": "시험 중 쓰기만 해도 수능을 2년 날리는 물건이 있습니다.",
+   "img": "Realistic photo of a pair of black-rimmed smart glasses lying on an exam desk next to an answer sheet and pencil, no readable text, no faces",
+   "q": [
+    "exam desk glasses"
+   ]
+  },
+  {
+   "lines": [
+    [
+     "정체는 ",
+     "*AI 스마트안경"
+    ],
+    [
+     "카메라로 정답 확인"
+    ]
+   ],
+   "say": "바로 AI 스마트안경입니다. 카메라로 문제를 보고 AI가 답을 알려줍니다.",
+   "img": "Realistic close-up photo of smart glasses with a tiny camera lens on the frame, soft light, no readable text",
+   "q": [
+    "smart glasses camera"
+   ],
+   "src": "경향신문"
+  },
+  {
+   "lines": [
+    [
+     "연세대·시립대 논술"
+    ],
+    [
+     "*실제로 적발"
+    ]
+   ],
+   "say": "올해 서울시립대와 연세대 논술시험에서 실제로 적발됐습니다.",
+   "img": "Realistic photo of an empty South Korean university exam hall with rows of desks, no people, no readable text",
+   "q": [
+    "exam hall"
+   ],
+   "src": "SBS Biz"
+  },
+  {
+   "lines": [
+    [
+     "수능 중 착용하면"
+    ],
+    [
+     "*다음 해 응시 박탈"
+    ]
+   ],
+   "say": "수능 중 착용하면 다음 해 수능 응시 자격까지 박탈됩니다.",
+   "img": "Realistic photo of a South Korean exam supervisor's table with a box of confiscated electronic devices, no faces, no readable text",
+   "q": [
+    "confiscated phones exam"
+   ],
+   "src": "정책브리핑"
+  }
+ ],
+ "caption": "시험 중 쓰기만 해도 수능을 2년 날리는 이것?\n\n정체는 AI 스마트안경입니다. 초소형 카메라·마이크가 달려 AI가 실시간으로 답을 알려줄 수 있습니다(경향신문).\n올해 서울시립대·연세대 논술시험에서 착용한 수험생이 실제로 적발됐습니다(SBS Biz).\n수능에서 AI 안경을 시험 중 착용하면 다음 해 수능 응시 자격까지 박탈됩니다(정책브리핑).\n중·고교 내신에서도 올해 4건이 확인돼 교육부가 기말고사부터 관리를 강화했습니다(경향신문).\n\n부모님께도 보내드리세요\n\n#생활경보 #오늘의뉴스 #스마트안경 #AI안경 #수능 #부정행위\n"
+}
