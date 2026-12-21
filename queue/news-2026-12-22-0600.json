@@ -1,0 +1,39 @@
+{
+ "publish": true,
+ "post_at": "2026-12-22T06:00:00+09:00",
+ "cat": "사회",
+ "date": "12.22",
+ "voice": "ko-KR-SunHiNeural",
+ "rate": "+18%",
+ "share_img": true,
+ "segs": [
+  {
+   "lines": [["외신이 지금"], ["북한 핵 ", "*다시 본 이유"]],
+   "say": "알자지라가 지금 북한 핵을 다시 정리한 이유가 있습니다.",
+   "img": "Realistic news photo of a distant ballistic missile exhaust trail rising into a grey winter sky over a calm sea, seen from far away, no people, no text",
+   "q": ["missile launch sky"]
+  },
+  {
+   "lines": [["핵탄두 약 60개"], ["1년 새 ", "*10개 늘어"]],
+   "src": "알자지라",
+   "say": "핵탄두는 약 60개로 1년 전보다 10개 늘었다는 추정입니다.",
+   "img": "Realistic news photo of a distant ballistic missile exhaust trail rising into a grey winter sky over a calm sea, seen from far away, no people, no text",
+   "q": ["nuclear warning"]
+  },
+  {
+   "lines": [["올해 탄도미사일"], ["*21번 발사"]],
+   "src": "알자지라",
+   "say": "올해 탄도미사일 발사는 21번, 작년엔 6번이었습니다.",
+   "img": "Realistic news photo of a military radar station on a snowy hilltop in South Korea at dusk, no people, no text",
+   "q": ["radar station"]
+  },
+  {
+   "lines": [["노동당 회의서"], ["*핵 강화 계획 ", "예고"]],
+   "src": "알자지라",
+   "say": "지금 열린 노동당 회의에서 핵 강화 계획이 나올 전망입니다.",
+   "img": "Realistic news photo of a military radar station on a snowy hilltop in South Korea at dusk, no people, no text",
+   "q": ["military radar"]
+  }
+ ],
+ "caption": "외신이 지금 북한 핵을 다시 본 이유?\n\n북한이 조립한 핵탄두는 약 60개로, 1년 전 50개에서 늘었다는 추정입니다(알자지라·SIPRI).\n지금까지 핵실험은 6번, 마지막은 2017년입니다(알자지라).\n올해 한국군이 확인한 탄도미사일 발사는 21번으로, 작년 한 해 6번보다 크게 늘었습니다(알자지라).\n진행 중인 노동당 회의에서 핵 능력 강화 계획이 나올 것으로 보입니다(알자지라).\n\n부모님께도 보내드리세요\n\n#생활경보 #오늘의뉴스 #외신 #북한 #핵무기 #미사일 #안보\n"
+}
