@@ -17,7 +17,7 @@ def audio():
     return None
 VURL=os.environ.get("VIDEO_URL","")
 def create(aid, resumable=False):
-    d={"media_type":"REELS","caption":cap,"share_to_feed":"true","access_token":T}
+    d={"media_type":"REELS","caption":cap,"share_to_feed":"true","is_ai_generated":"true","access_token":T}
     if resumable: d["upload_type"]="resumable"
     else: d["video_url"]=VURL
     if aid: d["audio_configuration"]=json.dumps({"audio_id":aid,"audio_volume":60,"video_volume":0})
