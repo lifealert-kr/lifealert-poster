@@ -1,7 +1,7 @@
 {
  "publish": true,
  "post_at": "2026-12-23T14:00:00+09:00",
- "cat": "생활경보",
+ "cat": "경제",
  "date": "12.23",
  "voice": "ko-KR-SunHiNeural",
  "rate": "+18%",
@@ -9,69 +9,66 @@
   {
    "lines": [
     [
-     "웅진씽크빅 회원이면"
+     "코스피 끌어내린"
     ],
     [
-     "지금 ",
-     "*확인할 이것"
+     "*미국의 이 법"
     ]
    ],
-   "say": "웅진씽크빅 회원이라면 지금 꼭 확인할 게 있습니다.",
-   "img": "Realistic photo of a padlock over a world map with binary code, no readable text",
-   "q": [
-    "data security lock"
-   ],
-   "photo": "assets/hack-lock.jpg",
-   "credit": "자료 사진 Pixabay"
+   "say": "22일 코스피를 끌어내린 미국의 법이 있습니다.",
+   "img": "",
+   "q": [],
+   "photo": "assets/12-23-1400-1.jpg",
+   "credit": "자료 사진 Pexels"
   },
   {
    "lines": [
     [
-     "*자녀 이름·생년월일"
+     "미 의회 통과한"
     ],
     [
-     "외부 공격으로 유출"
+     "*중국 반도체 규제"
     ]
    ],
-   "say": "스마트올 등 5개 서비스에서 자녀 이름과 생년월일이 유출됐습니다.",
-   "img": "Realistic photo of a child's learning tablet on a wooden desk at home in dim light, screen blank, no readable text, no faces",
-   "q": [
-    "tablet study desk"
-   ],
-   "src": "연합뉴스"
+   "say": "미국 의회가 중국으로 가는 첨단 반도체와 장비를 더 조이는 법안을 통과시켰습니다.",
+   "img": "",
+   "q": [],
+   "photo": "assets/12-23-1400-2.jpg",
+   "credit": "자료 사진 Pexels",
+   "src": "AP"
   },
   {
    "lines": [
     [
-     "어린이 오디오북"
+     "삼성전자 3.6%"
     ],
     [
-     "*딸기콩도 뚫렸다"
+     "*하이닉스 5.2% 하락"
     ]
    ],
-   "say": "어린이 오디오북 딸기콩 서버에도 외부 접속이 확인됐습니다.",
-   "img": "Realistic photo of a dark server room with a red warning light glowing between server racks, no readable text",
-   "q": [
-    "server room"
-   ],
-   "src": "헤럴드경제"
+   "say": "중국 수요가 줄 수 있다는 걱정에 삼성전자는 3.6%, SK하이닉스는 5.2% 떨어졌습니다.",
+   "img": "",
+   "q": [],
+   "photo": "assets/12-23-1400-3.jpg",
+   "credit": "자료 사진 Pexels",
+   "src": "서울경제"
   },
   {
    "lines": [
     [
-     "회사 사칭 문자"
+     "남은 절차는"
     ],
     [
-     "*링크 열지 마세요"
+     "*트럼프 서명"
     ]
    ],
-   "say": "웅진씽크빅을 사칭한 문자나 메일의 링크는 열지 마세요.",
-   "img": "Realistic photo of an elderly South Korean person's hand holding a smartphone with a suspicious message notification, no readable text, no faces",
-   "q": [
-    "phone scam message"
-   ],
-   "src": "연합뉴스"
+   "say": "22일 기준으로 트럼프 대통령의 서명이 남아 있습니다.",
+   "img": "",
+   "q": [],
+   "photo": "assets/12-23-1400-4.jpg",
+   "credit": "자료 사진 Pexels",
+   "src": "NBC"
   }
  ],
- "caption": "웅진씽크빅 회원이라면 지금 꼭 확인할 게 있습니다.\n\n웅진씽크빅 스마트올 진단평가·LMS·일대일톡·CP서비스·AI 스피킹 등 5개 서비스에서 외부 공격으로 개인정보가 유출됐습니다(연합뉴스).\n유출 항목은 보호자 이름, 자녀 이름·생년월일, 회원코드, 진단 이력 등입니다. 주민등록번호·결제정보는 포함되지 않았다고 회사는 밝혔습니다(연합뉴스).\n어린이 오디오북 딸기콩 서버에도 외부 접속이 확인됐습니다(헤럴드경제).\n유출 대상자에게는 문자·이메일로 개별 안내 중이며, 회사를 사칭한 연락이나 출처 모를 링크는 열지 말라고 당부했습니다(연합뉴스).\n\n부모님께도 보내드리세요\n\n#생활경보 #오늘의뉴스 #웅진씽크빅 #개인정보유출 #스마트올 #해킹 #스미싱주의\n"
+ "caption": "코스피 끌어내린 미국의 이 법?\n\n22일 코스피가 2.21% 내린 5,173.41로 마감했습니다. 삼성전자는 3.61%, SK하이닉스는 5.21% 떨어졌습니다(서울경제).\n미국 의회가 중국에 대한 첨단 반도체·장비 수출 통제를 강화하는 법안을 통과시킨 영향이 컸고, 국채 금리 상승 부담도 겹쳤습니다(서울경제).\n하원 표결은 331 대 0이었습니다. 22일 기준 트럼프 대통령의 서명이 남아 있습니다(NBC).\n\n부모님께도 보내드리세요\n\n#생활경보 #오늘의뉴스 #코스피 #반도체 #삼성전자 #SK하이닉스\n"
 }
