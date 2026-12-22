@@ -1,7 +1,7 @@
 {
  "publish": true,
  "post_at": "2026-12-23T20:00:00+09:00",
- "cat": "경제",
+ "cat": "생활경보",
  "date": "12.23",
  "voice": "ko-KR-SunHiNeural",
  "rate": "+18%",
@@ -9,69 +9,66 @@
   {
    "lines": [
     [
-     "수출 10년 만에 최대"
+     "유럽 은행 감독당국이"
     ],
     [
-     "국내선 ",
-     "*안 팔리는 이유"
+     "*집에 현금 두라는 이유"
     ]
    ],
-   "say": "자동차 수출은 10년 만에 최대인데, 국내선 안 팔리는 이유가 있습니다.",
-   "img": "Realistic photo of export cars lined up at a South Korean port with cranes, no readable text",
-   "q": [
-    "car export port"
-   ],
-   "photo": "assets/car-port.jpg",
+   "say": "유럽 은행 감독당국 인사가 집에 현금을 조금 두라고 말한 이유가 있습니다.",
+   "img": "",
+   "q": [],
+   "photo": "assets/12-23-2000-1.jpg",
    "credit": "자료 사진 Pexels"
   },
   {
    "lines": [
     [
-     "국산차 내수"
+     "은행 사이버 사고"
     ],
     [
-     "*2008년 이후 최저"
+     "*1년 새 45건서 90건"
     ]
    ],
-   "say": "올해 국산차 내수 판매는 129만 대로 2008년 이후 최저 전망입니다.",
-   "img": "Realistic photo of an empty car dealership showroom in South Korea, quiet, no people, no readable text",
-   "q": [
-    "empty car showroom"
-   ],
-   "src": "파이낸셜뉴스"
+   "say": "은행들이 신고한 사이버 사고가 1년 만에 45건에서 90건으로 두 배가 됐습니다.",
+   "img": "",
+   "q": [],
+   "photo": "assets/12-23-2000-2.jpg",
+   "credit": "자료 사진 Pexels",
+   "src": "유럽중앙은행"
   },
   {
    "lines": [
     [
-     "수입차는 오히려"
+     "결제가 막힐 때"
     ],
     [
-     "*역대 최대 37만대"
+     "*쓸 만큼만 조금"
     ]
    ],
-   "say": "반면 테슬라와 BYD 약진으로 수입차는 37만 대, 역대 최대가 예상됩니다.",
-   "img": "Realistic photo of electric cars charging in a modern South Korean parking garage, no logos, no readable text",
-   "q": [
-    "electric car charging"
-   ],
-   "src": "파이낸셜뉴스"
+   "say": "공격으로 은행 서비스가 잠시 멈출 때를 대비해, 쓸 만큼만 조금 두라는 조언입니다.",
+   "img": "",
+   "q": [],
+   "photo": "assets/12-23-2000-3.jpg",
+   "credit": "자료 사진 Pexels",
+   "src": "유럽중앙은행"
   },
   {
    "lines": [
     [
-     "내년엔 수출도"
+     "예금이 사라질"
     ],
     [
-     "*뒷걸음 전망"
+     "*걱정은 아니라고"
     ]
    ],
-   "say": "자동차산업협회는 내년 수출 2.1%, 생산 1.2% 감소를 전망했습니다.",
-   "img": "Realistic photo of a quiet automobile assembly line in a South Korean factory, no faces, no readable text",
-   "q": [
-    "car factory assembly"
-   ],
-   "src": "한국자동차산업협회"
+   "say": "예금이 사라질까 걱정할 필요는 없다고도 했습니다.",
+   "img": "",
+   "q": [],
+   "photo": "assets/12-23-2000-4.jpg",
+   "credit": "자료 사진 Pexels",
+   "src": "AFP"
   }
  ],
- "caption": "자동차 수출은 10년 만에 최대인데, 국내에선 안 팔리는 이유?\n\n올해 자동차 수출은 10년 만에 최대 실적이 예상됩니다(파이낸셜뉴스).\n하지만 국산차 내수 판매는 4.8% 줄어든 129만 대로 2008년 금융위기 이후 최저 수준이 될 전망입니다(파이낸셜뉴스).\n수입차는 테슬라·BYD 약진에 13.4% 늘어난 37만 대로 역대 최대가 기대됩니다(파이낸셜뉴스).\n한국자동차산업협회는 내년 수출 2.1%, 생산 1.2% 감소를 전망했습니다(아이뉴스24).\n\n부모님께도 보내드리세요\n\n#생활경보 #오늘의뉴스 #자동차수출 #국산차 #수입차 #전기차\n"
+ "caption": "유럽 은행 감독당국이 집에 현금 두라는 이유?\n\n유럽중앙은행(ECB) 은행감독위원회 안넬리 투오미넨 위원이 인터뷰에서 집에 소액의 현금을 두라고 조언했습니다(ECB).\n은행들이 신고한 사이버 사고가 2025년 45건에서 2026년 90건으로 늘었기 때문입니다(ECB).\n예금이 사라질 걱정은 할 필요가 없지만, 서비스 지연과 장애에는 대비해야 한다고 했습니다(AFP).\n위원 개인의 인터뷰 조언이며, 공식 규정은 아닙니다. 큰돈을 집에 두라는 뜻도 아닙니다.\n\n부모님께도 보내드리세요\n\n#생활경보 #오늘의뉴스 #외신 #유럽중앙은행 #사이버공격 #현금\n"
 }

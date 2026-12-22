@@ -5,71 +5,70 @@
  "date": "12.23",
  "voice": "ko-KR-SunHiNeural",
  "rate": "+18%",
- "share_img": true,
  "segs": [
   {
    "lines": [
     [
-     "CNN이 사흘 찾아간"
+     "혼자 사는 사람"
     ],
     [
-     "*남대문의 이 사람"
+     "*이 나이가 제일 많다"
     ]
    ],
-   "say": "CNN이 사흘이나 찾아간 남대문시장의 한 상인이 있습니다.",
-   "img": "Realistic photo of a colorful scarf stall in a narrow alley of Namdaemun Market in Seoul, warm evening light, no faces, no readable text",
-   "q": [
-    "namdaemun market scarf"
-   ],
-   "photo": "assets/12-21-2000-1.jpg",
+   "say": "혼자 사는 사람 중에 가장 많은 나이대가 있습니다.",
+   "img": "",
+   "q": [],
+   "photo": "assets/12-23-1600-1.jpg",
    "credit": "자료 사진 Pexels"
   },
   {
    "lines": [
     [
-     "사지 말라는데"
+     "1인가구 824만"
     ],
     [
-     "*손님이 줄 선다"
+     "*세 집 중 한 집 넘어"
     ]
    ],
-   "say": "손님에게 사지 말라고 말리는데, 오히려 줄이 늘어섭니다.",
+   "say": "지난해 1인가구는 824만 가구, 전체의 36.6%로 역대 최대입니다.",
    "img": "",
    "q": [],
-   "src": "CNN"
+   "photo": "assets/12-23-1600-2.jpg",
+   "credit": "자료 사진 Pexels",
+   "src": "국가데이터처"
   },
   {
    "lines": [
     [
-     "스카프 6장에"
+     "가장 많은 건"
     ],
     [
-     "*단돈 1만원"
+     "*70세 이상 20.7%"
     ]
    ],
-   "say": "스카프 여섯 장에 1만 원, 온라인 판매도 품절됐습니다.",
-   "img": "Realistic photo of neatly folded colorful scarves piled on a market table, close-up, no readable text",
-   "q": [
-    "folded scarves market"
-   ],
-   "src": "CNN",
-   "photo": "assets/12-21-2000-2.jpg",
-   "credit": "자료 사진 Pexels"
+   "say": "가장 많은 건 70세 이상으로, 20.7%를 차지했습니다.",
+   "img": "",
+   "q": [],
+   "photo": "assets/12-23-1600-3.jpg",
+   "credit": "자료 사진 Pexels",
+   "src": "국가데이터처"
   },
   {
    "lines": [
     [
-     "CNN 인터뷰도"
+     "여성은 70세 이상"
     ],
     [
-     "*끝내 거절"
+     "*남성은 30대 최다"
     ]
    ],
-   "say": "이 상인은 CNN의 인터뷰 요청도 거절했다고 전했습니다.",
+   "say": "여성은 70세 이상이, 남성은 30대가 가장 많았습니다.",
    "img": "",
    "q": [],
-   "src": "CNN"
+   "photo": "assets/12-23-1600-4.jpg",
+   "credit": "자료 사진 Pexels",
+   "src": "한국경제"
   }
  ],
- "caption": "CNN이 사흘이나 찾아간 남대문의 이 사람?\n\nCNN은 손님에게 \"사지 말라\"고 말리는데도 줄이 늘어서는 남대문시장 '스카프 아저씨'를 소개했습니다(CNN).\n스카프는 6장에 1만 원이고, 온라인 판매도 품절됐습니다(CNN).\n물건보다 그의 입담을 들으러 오는 손님이 많다고 CNN은 전했습니다(CNN).\nCNN 취재진은 사흘 연속 찾아갔지만 인터뷰는 거절당했습니다(CNN).\n\n부모님께도 보내드리세요\n\n#생활경보 #오늘의뉴스 #외신 #스카프아저씨 #남대문시장 #CNN\n"
+ "caption": "혼자 사는 사람, 어느 나이가 제일 많을까?\n\n지난해 국내 1인가구는 824만 4천 가구로 전체의 36.6%, 역대 최대입니다(국가데이터처).\n나이대로 보면 70세 이상이 20.7%로 가장 많았습니다(국가데이터처).\n여성은 70세 이상, 남성은 30대가 가장 많았습니다(한국경제).\n혼자 계신 부모님께 오늘 전화 한 통 어떠세요.\n\n부모님께도 보내드리세요\n\n#생활경보 #오늘의뉴스 #1인가구 #혼자사는사람 #통계 #부모님\n"
 }

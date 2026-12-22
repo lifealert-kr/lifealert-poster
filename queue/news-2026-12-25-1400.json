@@ -1,0 +1,75 @@
+{
+ "publish": true,
+ "post_at": "2026-12-25T14:00:00+09:00",
+ "cat": "사회",
+ "date": "12.25",
+ "voice": "ko-KR-SunHiNeural",
+ "rate": "+18%",
+ "share_img": true,
+ "segs": [
+  {
+   "lines": [
+    [
+     "CNN이 사흘 찾아간"
+    ],
+    [
+     "*남대문의 이 사람"
+    ]
+   ],
+   "say": "CNN이 사흘이나 찾아간 남대문시장의 한 상인이 있습니다.",
+   "img": "Realistic photo of a colorful scarf stall in a narrow alley of Namdaemun Market in Seoul, warm evening light, no faces, no readable text",
+   "q": [
+    "namdaemun market scarf"
+   ],
+   "photo": "assets/12-21-2000-1.jpg",
+   "credit": "자료 사진 Pexels"
+  },
+  {
+   "lines": [
+    [
+     "사지 말라는데"
+    ],
+    [
+     "*손님이 줄 선다"
+    ]
+   ],
+   "say": "손님에게 사지 말라고 말리는데, 오히려 줄이 늘어섭니다.",
+   "img": "",
+   "q": [],
+   "src": "CNN"
+  },
+  {
+   "lines": [
+    [
+     "스카프 6장에"
+    ],
+    [
+     "*단돈 1만원"
+    ]
+   ],
+   "say": "스카프 여섯 장에 1만 원, 온라인 판매도 품절됐습니다.",
+   "img": "Realistic photo of neatly folded colorful scarves piled on a market table, close-up, no readable text",
+   "q": [
+    "folded scarves market"
+   ],
+   "src": "CNN",
+   "photo": "assets/12-21-2000-2.jpg",
+   "credit": "자료 사진 Pexels"
+  },
+  {
+   "lines": [
+    [
+     "CNN 인터뷰도"
+    ],
+    [
+     "*끝내 거절"
+    ]
+   ],
+   "say": "이 상인은 CNN의 인터뷰 요청도 거절했다고 전했습니다.",
+   "img": "",
+   "q": [],
+   "src": "CNN"
+  }
+ ],
+ "caption": "CNN이 사흘이나 찾아간 남대문의 이 사람?\n\nCNN은 손님에게 \"사지 말라\"고 말리는데도 줄이 늘어서는 남대문시장 '스카프 아저씨'를 소개했습니다(CNN).\n스카프는 6장에 1만 원이고, 온라인 판매도 품절됐습니다(CNN).\n물건보다 그의 입담을 들으러 오는 손님이 많다고 CNN은 전했습니다(CNN).\nCNN 취재진은 사흘 연속 찾아갔지만 인터뷰는 거절당했습니다(CNN).\n\n부모님께도 보내드리세요\n\n#생활경보 #오늘의뉴스 #외신 #스카프아저씨 #남대문시장 #CNN\n"
+}

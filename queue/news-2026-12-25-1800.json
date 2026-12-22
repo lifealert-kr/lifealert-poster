@@ -1,0 +1,77 @@
+{
+ "publish": true,
+ "post_at": "2026-12-25T18:00:00+09:00",
+ "cat": "경제",
+ "date": "12.25",
+ "voice": "ko-KR-SunHiNeural",
+ "rate": "+18%",
+ "segs": [
+  {
+   "lines": [
+    [
+     "수출 10년 만에 최대"
+    ],
+    [
+     "국내선 ",
+     "*안 팔리는 이유"
+    ]
+   ],
+   "say": "자동차 수출은 10년 만에 최대인데, 국내선 안 팔리는 이유가 있습니다.",
+   "img": "Realistic photo of export cars lined up at a South Korean port with cranes, no readable text",
+   "q": [
+    "car export port"
+   ],
+   "photo": "assets/car-port.jpg",
+   "credit": "자료 사진 Pexels"
+  },
+  {
+   "lines": [
+    [
+     "국산차 내수"
+    ],
+    [
+     "*2008년 이후 최저"
+    ]
+   ],
+   "say": "올해 국산차 내수 판매는 129만 대로 2008년 이후 최저 전망입니다.",
+   "img": "Realistic photo of an empty car dealership showroom in South Korea, quiet, no people, no readable text",
+   "q": [
+    "empty car showroom"
+   ],
+   "src": "파이낸셜뉴스"
+  },
+  {
+   "lines": [
+    [
+     "수입차는 오히려"
+    ],
+    [
+     "*역대 최대 37만대"
+    ]
+   ],
+   "say": "반면 테슬라와 BYD 약진으로 수입차는 37만 대, 역대 최대가 예상됩니다.",
+   "img": "Realistic photo of electric cars charging in a modern South Korean parking garage, no logos, no readable text",
+   "q": [
+    "electric car charging"
+   ],
+   "src": "파이낸셜뉴스"
+  },
+  {
+   "lines": [
+    [
+     "내년엔 수출도"
+    ],
+    [
+     "*뒷걸음 전망"
+    ]
+   ],
+   "say": "자동차산업협회는 내년 수출 2.1%, 생산 1.2% 감소를 전망했습니다.",
+   "img": "Realistic photo of a quiet automobile assembly line in a South Korean factory, no faces, no readable text",
+   "q": [
+    "car factory assembly"
+   ],
+   "src": "한국자동차산업협회"
+  }
+ ],
+ "caption": "자동차 수출은 10년 만에 최대인데, 국내에선 안 팔리는 이유?\n\n올해 자동차 수출은 10년 만에 최대 실적이 예상됩니다(파이낸셜뉴스).\n하지만 국산차 내수 판매는 4.8% 줄어든 129만 대로 2008년 금융위기 이후 최저 수준이 될 전망입니다(파이낸셜뉴스).\n수입차는 테슬라·BYD 약진에 13.4% 늘어난 37만 대로 역대 최대가 기대됩니다(파이낸셜뉴스).\n한국자동차산업협회는 내년 수출 2.1%, 생산 1.2% 감소를 전망했습니다(아이뉴스24).\n\n부모님께도 보내드리세요\n\n#생활경보 #오늘의뉴스 #자동차수출 #국산차 #수입차 #전기차\n"
+}

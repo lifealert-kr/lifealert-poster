@@ -1,7 +1,7 @@
 {
  "publish": true,
  "post_at": "2026-12-23T18:00:00+09:00",
- "cat": "사회",
+ "cat": "생활",
  "date": "12.23",
  "voice": "ko-KR-SunHiNeural",
  "rate": "+18%",
@@ -9,68 +9,66 @@
   {
    "lines": [
     [
-     "시험 중 쓰기만 해도"
+     "고기 뺀 김밥이"
     ],
     [
-     "수능 ",
-     "*2년 날리는 이것"
+     "*미국서 대박난 이유"
     ]
    ],
-   "say": "시험 중 쓰기만 해도 수능을 2년 날리는 물건이 있습니다.",
-   "img": "Realistic photo of a pair of black-rimmed smart glasses lying on an exam desk next to an answer sheet and pencil, no readable text, no faces",
-   "q": [
-    "exam desk glasses"
-   ]
+   "say": "고기를 뺀 한국 김밥이 미국에서 대박난 이유가 있습니다.",
+   "img": "",
+   "q": [],
+   "photo": "assets/12-23-1800-1.jpg",
+   "credit": "자료 사진 Pexels"
   },
   {
    "lines": [
     [
-     "정체는 ",
-     "*AI 스마트안경"
+     "첫 물량 250톤"
     ],
     [
-     "카메라로 정답 확인"
+     "*한 달도 안 돼 완판"
     ]
    ],
-   "say": "바로 AI 스마트안경입니다. 카메라로 문제를 보고 AI가 답을 알려줍니다.",
-   "img": "Realistic close-up photo of smart glasses with a tiny camera lens on the frame, soft light, no readable text",
-   "q": [
-    "smart glasses camera"
-   ],
-   "src": "경향신문"
+   "say": "2023년 미국 마트에 나온 냉동김밥은 첫 물량 250톤이 한 달도 안 돼 다 팔렸습니다.",
+   "img": "",
+   "q": [],
+   "photo": "assets/12-23-1800-2.jpg",
+   "credit": "자료 사진 Pexels",
+   "src": "서울경제"
   },
   {
    "lines": [
     [
-     "연세대·시립대 논술"
+     "통관 어려운 고기 대신"
     ],
     [
-     "*실제로 적발"
+     "*유부와 우엉"
     ]
    ],
-   "say": "올해 서울시립대와 연세대 논술시험에서 실제로 적발됐습니다.",
-   "img": "Realistic photo of an empty South Korean university exam hall with rows of desks, no people, no readable text",
-   "q": [
-    "exam hall"
-   ],
-   "src": "SBS Biz"
+   "say": "통관이 어려운 고기 대신 유부와 우엉을 넣었더니, 채식하는 사람들까지 찾았습니다.",
+   "img": "",
+   "q": [],
+   "photo": "assets/12-23-1800-3.jpg",
+   "credit": "자료 사진 Pexels",
+   "src": "서울경제"
   },
   {
    "lines": [
     [
-     "수능 중 착용하면"
+     "3년 만에 이번엔"
     ],
     [
-     "*다음 해 응시 박탈"
+     "*제육 김밥 나왔다"
     ]
    ],
-   "say": "수능 중 착용하면 다음 해 수능 응시 자격까지 박탈됩니다.",
-   "img": "Realistic photo of a South Korean exam supervisor's table with a box of confiscated electronic devices, no faces, no readable text",
-   "q": [
-    "confiscated phones exam"
-   ],
-   "src": "정책브리핑"
+   "say": "그리고 3년 만에, 이번엔 고기가 든 제육 김밥도 미국 매장에 나왔습니다.",
+   "img": "",
+   "q": [],
+   "photo": "assets/12-23-1800-4.jpg",
+   "credit": "자료 사진 Pexels",
+   "src": "전자신문"
   }
  ],
- "caption": "시험 중 쓰기만 해도 수능을 2년 날리는 이것?\n\n정체는 AI 스마트안경입니다. 초소형 카메라·마이크가 달려 AI가 실시간으로 답을 알려줄 수 있습니다(경향신문).\n올해 서울시립대·연세대 논술시험에서 착용한 수험생이 실제로 적발됐습니다(SBS Biz).\n수능에서 AI 안경을 시험 중 착용하면 다음 해 수능 응시 자격까지 박탈됩니다(정책브리핑).\n중·고교 내신에서도 올해 4건이 확인돼 교육부가 기말고사부터 관리를 강화했습니다(경향신문).\n\n부모님께도 보내드리세요\n\n#생활경보 #오늘의뉴스 #스마트안경 #AI안경 #수능 #부정행위\n"
+ "caption": "고기 뺀 김밥이 미국서 대박난 이유?\n\n2023년 8월 미국 마트 트레이더조에 나온 한국 냉동김밥은 첫 물량 250톤이 한 달도 안 돼 팔렸습니다(서울경제).\n통관이 까다로운 고기 대신 유부와 우엉을 넣은 것이 채식 소비자까지 끌어들였습니다(서울경제).\n올해는 신제품 제육 김밥도 미국 매장에 나왔습니다. 다만 3년 전 같은 품절 현상은 아직 나타나지 않았습니다(전자신문).\n\n부모님께도 보내드리세요\n\n#생활경보 #오늘의뉴스 #냉동김밥 #K푸드 #김밥 #트레이더조\n"
 }
