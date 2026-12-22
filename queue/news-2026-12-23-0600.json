@@ -1,0 +1,26 @@
+{
+ "publish": true,
+ "post_at": "2026-12-23T06:00:00+09:00",
+ "cat": "경제",
+ "date": "12.23",
+ "voice": "ko-KR-SunHiNeural",
+ "rate": "+18%",
+ "share_img": true,
+ "segs": [
+  {"lines": [["블룸버그가 주목한"],["전기요금의 ","*이 변화"]],
+   "say": "블룸버그가 주목한 한국 전기요금의 변화가 있습니다.",
+   "img": "Realistic news photo of high-voltage transmission towers and power lines across South Korean countryside at dusk, no people, no text",
+   "q": ["power transmission towers"]},
+  {"lines": [["전국 11개 구역"],["*지역마다 ","요금 달라"]],
+   "say": "제주를 뺀 전국을 11개 구역으로 나눠 공장 전기요금을 매깁니다.",
+   "img": "", "q": [], "src": "블룸버그"},
+  {"lines": [["산업용 요금"],["*평균 5% ","인하"]],
+   "say": "산업용 요금은 평균 약 5% 내려 연 2조5천억 원이 줄어듭니다.",
+   "img": "Realistic news photo of a large South Korean steel and petrochemical industrial complex exterior by day, no people, no text",
+   "q": ["industrial complex factory"], "src": "블룸버그"},
+  {"lines": [["4월부터 시행"],["*서울은 그대로"]],
+   "say": "4월부터 시행되며 서울과 경기 남부는 요금이 그대로입니다.",
+   "img": "", "q": [], "src": "블룸버그"}
+ ],
+ "caption": "블룸버그가 주목한 한국 전기요금의 이 변화?\n\n정부가 제주를 뺀 전국을 11개 구역으로 나눠 산업용 전기요금을 지역마다 다르게 매기기로 했습니다(블룸버그).\n산업용 평균 요금은 약 5% 내린 kWh당 172.9원이 되고, 기업 부담은 연 2조5천억 원가량 줄어듭니다(블룸버그).\n수도권에서 멀수록 할인 폭이 커지고, 서울과 경기 남부 대부분은 그대로이며 오르는 지역은 없습니다(블룸버그).\n새 요금제는 4월부터 시행됩니다(블룸버그).\n\n부모님께도 보내드리세요\n\n#생활경보 #오늘의뉴스 #외신 #블룸버그 #전기요금 #산업용전기 #지역별요금제\n"
+}

@@ -1,0 +1,26 @@
+{
+ "publish": true,
+ "post_at": "2026-12-23T08:00:00+09:00",
+ "cat": "경제",
+ "date": "12.23",
+ "voice": "ko-KR-SunHiNeural",
+ "rate": "+18%",
+ "share_img": true,
+ "segs": [
+  {"lines": [["로이터가 주목한"],["한국 경제 ","*이 숫자"]],
+   "say": "로이터가 주목한 한국 경제의 숫자가 있습니다.",
+   "img": "Realistic news photo of the Seoul business district skyline with office towers in morning light, no people, no text",
+   "q": ["Seoul skyline business district"]},
+  {"lines": [["내년 성장률"],["*3.9% ","전망"]],
+   "say": "정부는 내년 성장률을 3.9%로, 2021년 이후 최고로 봤습니다.",
+   "img": "", "q": [], "src": "로이터"},
+  {"lines": [["내년 정책 초점"],["*불평등 줄이기"]],
+   "say": "정부는 내년 정책의 초점을 불평등 완화에 두기로 했습니다.",
+   "img": "Realistic news photo of a modern public rental apartment complex in South Korea on a clear day, no people, no text",
+   "q": ["apartment complex Korea"], "src": "로이터"},
+  {"lines": [["일자리·대출·주거"],["*저소득층 지원"]],
+   "say": "공공 일자리와 저금리 대출, 청년 공공주택을 늘립니다.",
+   "img": "", "q": [], "src": "로이터"}
+ ],
+ "caption": "로이터가 주목한 한국 경제의 이 숫자?\n\n기획재정부는 내년 경제성장률을 3.9%로 전망했습니다. 2021년 이후 가장 높은 수치입니다(로이터).\n지난 7월에는 내년 성장률을 2.2%로 내다봤습니다(로이터).\n정부는 내년 정책의 초점을 불평등 완화에 두고 일자리, 가계·소상공인 금융, 주거 세 분야를 챙기기로 했습니다(로이터).\n공공 일자리와 직업훈련, 저금리 정책대출과 채무조정, 청년·저소득층 공공주택이 포함됩니다(로이터).\n\n부모님께도 보내드리세요\n\n#생활경보 #오늘의뉴스 #외신 #로이터 #경제성장률 #경제전망 #불평등\n"
+}
