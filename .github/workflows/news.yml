@@ -2,6 +2,7 @@ name: news
 # queue/news-YYYY-MM-DD-HHMM.json 을 post_at(KST)에 게시. push 하면 미리보기만 만듦(게시 X).
 on:
   schedule:
+    - cron: "35 17 * * *"   # 02:35 KST → 03:00 게시(빈 새벽 칸, 예약 있을 때만)
     - cron: "35 20 * * *"   # 05:35 KST → 06:00 게시
     - cron: "35 22 * * *"   # 07:35 KST → 08:00 게시
     - cron: "35 2 * * *"    # 11:35 KST → 12:00 게시(실시간)
