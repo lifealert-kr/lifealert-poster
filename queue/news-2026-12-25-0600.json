@@ -1,0 +1,39 @@
+{
+ "publish": true,
+ "post_at": "2026-12-25T06:00:00+09:00",
+ "cat": "사회",
+ "date": "12.25",
+ "voice": "ko-KR-SunHiNeural",
+ "rate": "+18%",
+ "share_img": true,
+ "segs": [
+  {
+   "lines": [["알자지라가 짚은"], ["공짜 AI의 ", "*이 점수"]],
+   "say": "알자지라가 짚은, 한국 공짜 AI의 점수가 있습니다.",
+   "img": "Realistic news photo of a South Korean commuter holding a smartphone with a generic AI chat app on a Seoul subway train, hands only, no faces, no text",
+   "q": ["smartphone chat app subway"]
+  },
+  {
+   "lines": [["기차표 예매까지"], ["*AI가 대신"]],
+   "say": "정부의 무료 AI 비서가 전화와 카톡으로 기차표 예매까지 해줍니다.",
+   "img": "",
+   "q": [],
+   "src": "알자지라"
+  },
+  {
+   "lines": [["외부 평가 점수"], ["*8에서 11점"]],
+   "say": "외부 평가에서 이 모델들은 8에서 11점, 1위 모델은 65점이었습니다.",
+   "img": "Realistic news photo of a laptop on an office desk showing abstract colorful bar charts, dim evening light, no readable text, no people",
+   "q": ["laptop bar chart office"],
+   "src": "알자지라"
+  },
+  {
+   "lines": [["시범 운영은"], ["*30일까지"]],
+   "say": "시범 운영은 30일까지, 내년엔 2500억 원이 들어갑니다.",
+   "img": "",
+   "q": [],
+   "src": "알자지라"
+  }
+ ],
+ "caption": "알자지라가 짚은 한국 공짜 AI의 이 점수?\n\n정부의 무료 AI 서비스 '모두의 AI'가 시범 운영 중이며, SK텔레콤·KT·카카오가 운영을 맡았습니다(알자지라).\n전화·문자·카카오톡으로 기차표 예매, 복지 혜택 신청 등을 도와줍니다(알자지라).\n외부 평가기관 Artificial Analysis 지수에서 바탕 모델들은 8~11점, 1위 모델은 65점이었습니다(알자지라).\n시범 운영은 12월 30일까지, 정부는 내년 2500억 원을 투입할 계획입니다(알자지라).\n\n부모님께도 보내드리세요\n\n#생활경보 #오늘의뉴스 #외신 #모두의AI #인공지능 #알자지라 #무료AI\n"
+}
