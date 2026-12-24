@@ -18,8 +18,8 @@
    "say": "현대차가 한국에 삼십 년 만에 새 공장을 열었습니다. 그곳은 어디일까요?",
    "img": "",
    "q": [
-    "car factory",
-    "car production"
+    "robot arm",
+    "industrial robot"
    ]
   },
   {
@@ -34,8 +34,8 @@
    "say": "답은 울산입니다. 십이월 삼일 전기차 전용 공장이 문을 열었습니다.",
    "img": "",
    "q": [
-    "electric car",
-    "electric vehicle"
+    "car charging",
+    "charging station"
    ],
    "src": "블룸버그·쿼츠"
   },
@@ -51,18 +51,18 @@
    "say": "이조 육천억 원을 들였고, 한 해 이십만 대까지 만들 수 있습니다.",
    "img": "",
    "q": [
-    "cars parking",
-    "car port"
+    "parking lot",
+    "cars"
    ],
    "src": "블룸버그·쿼츠"
   },
   {
    "lines": [
     [
-     "외신이 붙인 말은"
+     "그런데 시기가"
     ],
     [
-     "*쉽지 않은 시장"
+     "*쉽지 않다"
     ]
    ],
    "say": "블룸버그는 전기차 수요가 들쭉날쭉하고, 중국과의 경쟁도 치열한 때라고 짚었습니다.",
