@@ -1,0 +1,39 @@
+{
+ "publish": true,
+ "post_at": "2026-12-25T08:00:00+09:00",
+ "cat": "경제",
+ "date": "12.25",
+ "voice": "ko-KR-SunHiNeural",
+ "rate": "+18%",
+ "share_img": true,
+ "segs": [
+  {
+   "lines": [["이코노미스트가"], ["한국을 꼽은 ", "*이유"]],
+   "say": "영국 이코노미스트가 올해 한국 경제를 높이 꼽은 이유가 있습니다.",
+   "img": "Realistic news photo of a South Korean city skyline at dusk with modern office towers along a river, wide shot, no people, no text",
+   "q": ["seoul skyline dusk"]
+  },
+  {
+   "lines": [["OECD 38개국 중"], ["*한국이 2위"]],
+   "say": "OECD 38개국 경제 성적에서 한국이 2위에 올랐습니다.",
+   "img": "",
+   "q": [],
+   "src": "이코노미스트"
+  },
+  {
+   "lines": [["AI 투자 붐에"], ["*메모리 반도체"]],
+   "say": "AI 투자 붐으로 메모리 반도체 수요가 크게 늘어난 덕분입니다.",
+   "img": "Realistic news photo of rows of server racks with blue lights inside a large data center, no people, no text",
+   "q": ["data center server racks"],
+   "src": "이코노미스트"
+  },
+  {
+   "lines": [["1위 슬로베니아"], ["*독일은 29위"]],
+   "say": "1위는 슬로베니아, 미국은 중간, 독일은 29위였습니다.",
+   "img": "",
+   "q": [],
+   "src": "이코노미스트"
+  }
+ ],
+ "caption": "이코노미스트가 올해 한국 경제를 높이 꼽은 이유?\n\n영국 이코노미스트가 OECD 38개국의 올해 경제 성적을 매겼고, 한국이 2위에 올랐습니다(이코노미스트).\nGDP·주가·근원물가·실업률·재정적자 다섯 가지를 따졌습니다(이코노미스트).\nAI 인프라 투자 붐과 메모리 반도체 수요가 SK하이닉스·삼성전자 실적을 끌어올렸다는 평가입니다(이코노미스트).\n1위는 슬로베니아, 3위 포르투갈이고 미국은 중간, 독일은 29위, 꼴찌는 아이슬란드였습니다(이코노미스트).\n\n부모님께도 보내드리세요\n\n#생활경보 #오늘의뉴스 #외신 #이코노미스트 #한국경제 #반도체 #OECD\n"
+}
