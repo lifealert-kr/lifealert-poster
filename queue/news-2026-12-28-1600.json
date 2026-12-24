@@ -51,7 +51,7 @@
    "say": "천연가스를 나르는 엘엔지 운반선 경쟁력을 높게 봤습니다.",
    "img": "",
    "q": [
-    "tanker ship",
+    "container ship",
     "cargo ship"
    ],
    "src": "블룸버그·UPI"
@@ -68,8 +68,8 @@
    "say": "배 엔진을 직접 만들어, 사 오는 것보다 비용을 최대 이십 퍼센트 줄일 수 있다고 분석했습니다.",
    "img": "",
    "q": [
-    "ship engine",
-    "engine factory"
+    "welding",
+    "factory metal"
    ],
    "src": "블룸버그·UPI"
   }
