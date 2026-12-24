@@ -18,8 +18,8 @@
    "say": "한국전쟁 뒤 미군이 가져온 음식을, 한국이 싹 바꿔 놨습니다. 지금은 세계가 줄을 섭니다.",
    "img": "",
    "q": [
-    "frying oil",
-    "deep fried"
+    "deep fryer",
+    "frying"
    ]
   },
   {
@@ -68,8 +68,8 @@
    "say": "가디언은 치킨이 세계로 퍼지는 한국 음식의 맨 앞에 서 있다고 했습니다. 오늘 밤, 한 마리 어떠세요?",
    "img": "",
    "q": [
-    "beer glass",
-    "beer"
+    "beer pouring",
+    "restaurant"
    ],
    "src": "가디언"
   }
