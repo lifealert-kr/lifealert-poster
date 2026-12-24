@@ -18,8 +18,8 @@
    "say": "중국 매체가 신나서 기사를 썼습니다. 한국인이 중국 간식에 푹 빠졌다는 겁니다. 뭘까요?",
    "img": "",
    "q": [
-    "street food",
-    "chinese food"
+    "chinese lantern",
+    "shanghai"
    ]
   },
   {
@@ -34,15 +34,15 @@
    "say": "바로 구운 고구마 스틱입니다. 겉은 바삭하고 속은 쫀득해, 중국 여행 간 한국인들 후기가 쏟아졌습니다.",
    "img": "",
    "q": [
-    "sweet potato",
-    "potato"
+    "charcoal fire",
+    "embers"
    ],
    "src": "중국 글로벌타임스"
   },
   {
    "lines": [
     [
-     "한 봉지"
+     "값은 얼마일까"
     ],
     [
      "*22.2위안"
