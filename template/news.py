@@ -21,7 +21,7 @@ K=os.environ.get('PIXABAY_KEY','')
 def media(i,qs):
     for q in qs:
         try:
-            r=requests.get('https://pixabay.com/api/videos/',params={'key':K,'q':q,'safesearch':'true','per_page':5},timeout=20).json()
+            r=requests.get('https://pixabay.com/api/videos/',params={'key':K,'q':q,'safesearch':'true','video_type':'film','per_page':5},timeout=20).json()
             for h in r.get('hits',[]):
                 if not any(w in h.get('tags','').lower() for w in q.lower().split()): continue
                 v=h['videos'].get('medium') or h['videos'].get('small')
