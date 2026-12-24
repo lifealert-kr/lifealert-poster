@@ -45,9 +45,10 @@ jobs:
       - name: tools
         if: steps.pick.outputs.file != ''
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
-          pip install -q pillow edge-tts gTTS requests
-          npm pack pretendard >/dev/null && tar xzf pretendard-*.tgz
+          # 설치가 멈추면 4분 뒤 끊고 다시 시도(다음 게시까지 막히지 않게)
+          for i in 1 2 3; do sudo timeout -k 10 240 bash -c 'apt-get update -qq && apt-get install -y -qq ffmpeg >/dev/null' && break; sleep 5; done; command -v ffmpeg
+          timeout 180 pip install -q pillow edge-tts gTTS requests
+          (timeout 120 npm pack pretendard >/dev/null || timeout 120 npm pack pretendard >/dev/null) && tar xzf pretendard-*.tgz
           cp package/dist/public/static/Pretendard-{Black,ExtraBold,Medium}.otf template/
       - name: render
         if: steps.pick.outputs.file != ''
