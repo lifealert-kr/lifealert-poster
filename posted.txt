@@ -33,3 +33,4 @@ queue/news-2026-12-25-1400.json
 queue/news-2026-12-25-1600.json
 queue/news-2026-12-25-1800.json
 queue/news-2026-12-25-2000.json
+queue/news-2026-12-26-0600.json
