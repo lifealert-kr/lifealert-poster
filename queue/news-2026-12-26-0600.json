@@ -1,0 +1,39 @@
+{
+ "publish": true,
+ "post_at": "2026-12-26T06:00:00+09:00",
+ "cat": "경제",
+ "date": "12.26",
+ "voice": "ko-KR-SunHiNeural",
+ "rate": "+18%",
+ "share_img": true,
+ "segs": [
+  {
+   "lines": [["에스토니아가"], ["*K9 더 산 이유"]],
+   "say": "에스토니아 방송이 전한, 한국 K9 자주포를 더 사들인 이유가 있습니다.",
+   "img": "Realistic news photo of a row of tracked self-propelled howitzers parked at a snowy Northern European military base, no people, no text",
+   "q": ["self-propelled howitzer snow base"]
+  },
+  {
+   "lines": [["이번 주 12대 도착"], ["*36대 모두 인도"]],
+   "say": "이번 주 12대가 더 도착해, 산 36대가 모두 들어왔습니다.",
+   "img": "",
+   "q": [],
+   "src": "에스토니아 공영방송"
+  },
+  {
+   "lines": [["우크라이나 전쟁 뒤"], ["*12대 추가 결정"]],
+   "say": "처음엔 24대였지만, 우크라이나 전쟁을 보고 12대를 더 샀습니다.",
+   "img": "Realistic news photo of a tracked self-propelled artillery vehicle driving on a snowy forest road in winter, no people visible, no text",
+   "q": ["artillery vehicle winter forest"],
+   "src": "에스토니아 공영방송"
+  },
+  {
+   "lines": [["사거리 24킬로에서"], ["*최대 50킬로"]],
+   "say": "옛 견인포는 24킬로, 이제는 최대 50킬로까지 쏠 수 있습니다.",
+   "img": "",
+   "q": [],
+   "src": "에스토니아 공영방송"
+  }
+ ],
+ "caption": "에스토니아가 한국 K9 자주포를 더 산 이유?\n\n이번 주 K9 자주포 12대가 추가로 도착해, 에스토니아가 산 36대가 모두 들어왔습니다(에스토니아 공영방송 ERR).\n처음 계약은 24대였고, 2023년 우크라이나 전쟁을 보고 12대를 더 사기로 했습니다(ERR).\n훈련·예비부품 포함 총비용은 약 1억 2천만 유로입니다(ERR).\n옛 견인포 사거리는 24km, K9은 일반 탄으로 30km, 일부 탄으로 최대 50km입니다(ERR).\n\n부모님께도 보내드리세요\n\n#생활경보 #오늘의뉴스 #외신 #K9자주포 #방산수출 #에스토니아 #K방산\n"
+}

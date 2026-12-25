@@ -1,0 +1,39 @@
+{
+ "publish": true,
+ "post_at": "2026-12-26T08:00:00+09:00",
+ "cat": "사회",
+ "date": "12.26",
+ "voice": "ko-KR-SunHiNeural",
+ "rate": "+18%",
+ "share_img": true,
+ "segs": [
+  {
+   "lines": [["로이터가 짚은"], ["한전 해킹의 ", "*이 문서"]],
+   "say": "로이터가 짚은, 한전 해킹으로 빠져나간 문서가 있습니다.",
+   "img": "Realistic news photo of a South Korean electrical substation with high-voltage transmission towers at dusk, no people, no text",
+   "q": ["power substation transmission towers dusk"]
+  },
+  {
+   "lines": [["11월 19일 해킹"], ["*460건 넘게 유출"]],
+   "say": "지난달 19일 해킹으로 문서 460건 이상이 새어 나갔습니다.",
+   "img": "",
+   "q": [],
+   "src": "로이터"
+  },
+  {
+   "lines": [["공군과 함께한 사업"], ["*군 기밀 도면 6건"]],
+   "say": "그중 6건은 공군과 함께한 전력시설 사업의 열람 제한 도면이었습니다.",
+   "img": "Realistic news photo of a dimly lit server room with rows of racks and blinking lights, no people, no text",
+   "q": ["server room dark racks"],
+   "src": "로이터"
+  },
+  {
+   "lines": [["한전은 사과하고"], ["*보안 강화 나서"]],
+   "say": "한전은 사과하고, 정부는 사이버범죄 처벌을 강화할 계획입니다.",
+   "img": "",
+   "q": [],
+   "src": "로이터"
+  }
+ ],
+ "caption": "로이터가 짚은 한전 해킹의 이 문서?\n\n한국전력에서 11월 19일 발생한 해킹으로 문서 460건 이상이 유출됐습니다(로이터).\n이 중 6건은 공군과 함께 진행한 전력시설 개선 사업의 열람 제한 등급 도면이었습니다(로이터).\n나머지는 '공군' 같은 키워드가 들어간 군 조달 입찰 자료였습니다(로이터).\n한전은 사과하고 보안을 강화했으며, 정부는 사이버범죄 처벌 강화와 AI 대응을 추진합니다(로이터).\n\n부모님께도 보내드리세요\n\n#생활경보 #오늘의뉴스 #외신 #한전해킹 #정보유출 #사이버보안 #로이터\n"
+}
