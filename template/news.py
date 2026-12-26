@@ -54,7 +54,7 @@ def gem(i,prompt):
     return None
 def own(s):
     p=s.get('photo')
-    if p and os.path.exists(os.path.join(os.path.dirname(D),p)): return os.path.join(os.path.dirname(D),p),'own',s.get('credit','자료 사진')
+    if p and os.path.exists(os.path.join(os.path.dirname(D),p)): return os.path.join(os.path.dirname(D),p),('ownv' if p.endswith('.mp4') else 'own'),s.get('credit','자료 사진')
     return None
 meds=[]
 for i,s in enumerate(S['segs']):
@@ -78,7 +78,7 @@ for i,s in enumerate(S['segs']):
         parts=[(p[1:],1) if p.startswith('*') else (p,0) for p in ln]
         tw=sum(d.textlength(t,font=ft) for t,_ in parts); x=(W-tw)/2; y=340+k*118
         for t,c in parts: d.text((x,y),t,font=ft,fill=Y if c else 'white'); x+=d.textlength(t,font=ft)
-    d.text((60,1622),('출처 '+s['src']+' · ' if s.get('src') else '')+({'ai':'AI 생성 이미지','own':meds[i][2]}.get(meds[i][1],'자료 영상 Pixabay')+' · AI 낭독'),font=f('Medium',22),fill=(85,85,85))
+    d.text((60,1622),('출처 '+s['src']+' · ' if s.get('src') else '')+({'ai':'AI 생성 이미지','own':meds[i][2],'ownv':meds[i][2]}.get(meds[i][1],'자료 영상 Pixabay')+' · AI 낭독'),font=f('Medium',22),fill=(85,85,85))
     im.save(f'{O}/t{i}.png')
 # 3) compose
 pad=0.35; starts=[]; t=0
@@ -89,12 +89,12 @@ with open(f'{O}/al.txt','w') as fl:
 subprocess.run(['ffmpeg','-y','-loglevel','error']+sum([['-i',a] for a,_,_ in segs],[])+['-filter_complex',''.join(f'[{i}]apad=pad_dur={pad}[p{i}];' for i in range(len(segs)))+''.join(f'[p{i}]' for i in range(len(segs)))+f'concat=n={len(segs)}:v=0:a=1[a]','-map','[a]',f'{O}/voice.m4a'],check=True)
 m=Image.new('L',(1000,960),0); ImageDraw.Draw(m).rounded_rectangle([0,0,999,959],28,fill=255); m.save(f'{O}/mask.png')
 ins=['-loop','1','-i',f'{O}/bg.png']
-for fn,k,_ in meds: ins+=(['-stream_loop','-1','-i',fn] if k=='video' else ['-loop','1','-i',fn])
+for fn,k,_ in meds: ins+=(['-stream_loop','-1','-i',fn] if k in ('video','ownv') else ['-loop','1','-i',fn])
 ins+=sum([['-i',f'{O}/t{i}.png'] for i in range(len(segs))],[])+['-loop','1','-i',f'{O}/mask.png','-i',f'{O}/voice.m4a']
 n=len(segs); fc=''
 for i in range(n):
     a0=starts[i]; dur=(starts[i+1] if i+1<n else T)-a0
-    up=4400 if meds[i][1]!='video' else 1100; uh=int(up*0.96)
+    up=4400 if meds[i][1] not in ('video','ownv') else 1100; uh=int(up*0.96)
     fc+=f"[{i+1}]scale=w='if(gt(a,1000/960),-2,{up})':h='if(gt(a,1000/960),{uh},-2)',crop={up}:{uh},zoompan=z='1+0.0008*on':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s=1000x960:fps=30,trim=duration={dur:.2f},setpts=PTS-STARTPTS,setsar=1[c{i}];"
 fc+=''.join(f'[c{i}]' for i in range(n))+f"concat=n={n}:v=1:a=0,format=rgba[cl];[{2*n+1}]format=gray,trim=duration={T:.2f}[mk];[cl][mk]alphamerge[cm];[0][cm]overlay=40:640,trim=duration={T:.2f}[v0];"
 for i in range(n):
