@@ -9,7 +9,7 @@ def tts(i,text):
     out=f'{O}/a{i}.mp3'
     try:
         import edge_tts
-        asyncio.run(edge_tts.Communicate(text,S['voice'],rate=S.get('rate','+8%')).save(out))
+        asyncio.run(edge_tts.Communicate(text,S['voice'],rate=S.get('rate','+8%'),pitch=S.get('pitch','+0Hz')).save(out))
         engine='edge'
     except Exception as e:
         print('edge fail',e); from gtts import gTTS; gTTS(text,lang='ko').save(out); engine='gtts'
