@@ -1,8 +1,8 @@
 {
  "publish": true,
- "post_at": "2027-01-01T14:00:00+09:00",
+ "post_at": "2026-12-27T12:00:00+09:00",
  "cat": "해외시선",
- "date": "1.1",
+ "date": "12.27",
  "voice": "ko-KR-SunHiNeural",
  "rate": "+18%",
  "segs": [
@@ -20,7 +20,7 @@
    "q": [
     "robot"
    ],
-   "photo": "assets/01-01-1400-1.jpg",
+   "photo": "assets/12-27-1200-1.jpg",
    "credit": "AI 생성 이미지",
    "src": "AFP 2026년 4월"
   },
@@ -38,7 +38,7 @@
    "q": [
     "robot arm"
    ],
-   "photo": "assets/01-01-1400-2.jpg",
+   "photo": "assets/12-27-1200-2.jpg",
    "credit": "AI 생성 이미지",
    "src": "AFP 2026년 4월"
   },
@@ -56,7 +56,7 @@
    "q": [
     "smartphone"
    ],
-   "photo": "assets/01-01-1400-3.jpg",
+   "photo": "assets/12-27-1200-3.jpg",
    "credit": "AI 생성 이미지",
    "src": "AFP 2026년 4월"
   },
@@ -74,7 +74,7 @@
    "q": [
     "snow street"
    ],
-   "photo": "assets/01-01-1400-4.jpg",
+   "photo": "assets/12-27-1200-4.jpg",
    "credit": "AI 생성 이미지",
    "src": "AFP 2026년 4월"
   }
