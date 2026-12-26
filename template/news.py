@@ -78,7 +78,7 @@ for i,s in enumerate(S['segs']):
         parts=[(p[1:],1) if p.startswith('*') else (p,0) for p in ln]
         tw=sum(d.textlength(t,font=ft) for t,_ in parts); x=(W-tw)/2; y=340+k*118
         for t,c in parts: d.text((x,y),t,font=ft,fill=Y if c else 'white'); x+=d.textlength(t,font=ft)
-    d.text((60,1622),('출처 '+s['src']+' · ' if s.get('src') else '')+({'ai':'AI 생성 이미지','own':meds[i][2],'ownv':meds[i][2]}.get(meds[i][1],'자료 영상 Pixabay')+' · AI 낭독'),font=f('Medium',22),fill=(85,85,85))
+    d.text((60,1622),('출처 '+s['src']+' · ' if s.get('src') else '')+({'ai':'AI 생성 이미지','own':meds[i][2],'ownv':meds[i][2]}.get(meds[i][1],'자료 영상 Pixabay')+' · AI 낭독'),font=f('Medium',28),fill=(165,165,165))
     im.save(f'{O}/t{i}.png')
 # 3) compose
 pad=0.35; starts=[]; t=0
