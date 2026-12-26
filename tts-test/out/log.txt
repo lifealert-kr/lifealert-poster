@@ -1,1 +1,4 @@
-{"tts": ["edge", "edge", "edge", "edge"], "media": [["ai", "gemini-3.1-flash-image-preview"], ["ai", "gemini-3.1-flash-image-preview"], ["ai", "gemini-3.1-flash-image-preview"], ["ai", "gemini-3.1-flash-image-preview"]], "errs": []}
+1 ko-KR-SunHiNeural +18% ok
+2 ko-KR-SunHiNeural +6% ok
+3 ko-KR-HyunsuMultilingualNeural +12% ok
+4 ko-KR-InJoonNeural +10% ok
