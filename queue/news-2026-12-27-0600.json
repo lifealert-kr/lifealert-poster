@@ -1,0 +1,40 @@
+{
+ "publish": true,
+ "post_at": "2026-12-27T06:00:00+09:00",
+ "cat": "생활경보",
+ "date": "12.27",
+ "voice": "ko-KR-SunHiNeural",
+ "rate": "-4%",
+ "pitch": "-4Hz",
+ "share_img": true,
+ "segs": [
+  {
+   "lines": [["로이터가 전한"], ["여행객 ", "*이 정보 유출"]],
+   "say": "로이터가 전했는데요, 해외여행객 정보가 새어 나갔다고 해요.",
+   "img": "Realistic news photo of an empty customs declaration area at a South Korean international airport arrival hall, rows of gates and signs blurred, no people, no text",
+   "q": ["airport customs arrival hall empty"]
+  },
+  {
+   "lines": [["관세청 신고 사이트"], ["*86만 명 정보 유출"]],
+   "say": "관세청 여행자 신고 사이트가 뚫려서, 86만 명 정도가 피해를 봤대요.",
+   "img": "",
+   "q": [],
+   "src": "로이터"
+  },
+  {
+   "lines": [["이름·생년월일"], ["*여권번호 앞 3자리"]],
+   "say": "이름이랑 생년월일, 여권번호 앞 세 자리까지 빠져나갔다고 해요.",
+   "img": "Realistic news photo of a laptop on a desk next to a closed passport and boarding pass, dim blue light from the screen, no faces, no readable text",
+   "q": ["passport laptop cyber security"],
+   "src": "로이터"
+  },
+  {
+   "lines": [["관세청 개별 통지"], ["*국정원 합동 점검"]],
+   "say": "관세청은 대상자에게 직접 알리고, 국정원이랑 함께 점검한대요.",
+   "img": "",
+   "q": [],
+   "src": "로이터"
+  }
+ ],
+ "caption": "로이터가 전한, 해외여행객 86만 명의 이 정보?\n\n관세청 여행자 온라인 신고 시스템이 AI를 이용한 것으로 의심되는 해킹을 당해 약 86만 명의 정보가 노출됐습니다(로이터).\n이름, 생년월일, 여권번호 앞 세 자리, 세관 신고 내용, 동반 가족 수 등이 포함됐습니다(로이터).\n관세청은 22일 비정상 접속을 발견해 차단했고, 25일 이를 발표했습니다(로이터).\n관세청은 대상자 전원에게 알리고 국정원·사이버보안 당국과 합동 점검을 받을 계획입니다(로이터).\n\n부모님께도 보내드리세요\n\n#생활경보 #오늘의뉴스 #외신 #관세청 #개인정보유출 #해킹 #해외여행\n"
+}
