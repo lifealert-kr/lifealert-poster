@@ -1,0 +1,40 @@
+{
+ "publish": true,
+ "post_at": "2026-12-28T06:00:00+09:00",
+ "cat": "정치",
+ "date": "12.28",
+ "voice": "ko-KR-SunHiNeural",
+ "rate": "-4%",
+ "pitch": "-4Hz",
+ "share_img": true,
+ "segs": [
+  {
+   "lines": [["로이터가 짚은"], ["핵잠수함의 ", "*이 조건"]],
+   "say": "로이터가 짚었는데요, 한국 핵잠수함에 붙은 조건이 있다고 해요.",
+   "img": "Realistic news photo of a large dark gray submarine docked at a South Korean naval shipyard pier on a cold clear morning, cranes in the background, no people's faces, no text",
+   "q": ["submarine naval shipyard"]
+  },
+  {
+   "lines": [["대통령 직접 밝혀"], ["*건조 절차 시작"]],
+   "say": "대통령이 이미 건조 절차를 시작했고, 상세 설계에 들어간다고 밝혔대요.",
+   "img": "",
+   "q": [],
+   "src": "로이터"
+  },
+  {
+   "lines": [["연료 농축우라늄"], ["*미국에서 받아야"]],
+   "say": "다만 연료인 농축우라늄은 협정상 미국에서 받아야 한다고 해요.",
+   "img": "Realistic news photo of a submarine hull section inside a shipbuilding hall, welding sparks far away, industrial lights, no faces, no text",
+   "q": ["submarine construction hall"],
+   "src": "로이터"
+  },
+  {
+   "lines": [["한미 실무 협의"], ["*다시 이어간다"]],
+   "say": "그래서 한미가 실무 협의를 다시 이어가기로 했대요.",
+   "img": "",
+   "q": [],
+   "src": "로이터"
+  }
+ ],
+ "caption": "로이터가 짚은, 한국 핵잠수함의 이 조건?\n\n이재명 대통령은 26일 X에 핵추진 잠수함 건조 절차를 이미 시작했다고 밝혔습니다(로이터).\n예산을 확보하고 상세 설계에 들어가는 단계라고 설명했습니다(로이터).\n한미 원자력 협정에 따라 연료인 농축우라늄은 미국에서 받아야 합니다(로이터).\n양국은 이달 정상 회담 뒤 잠수함 실무 협의를 재개하기로 했습니다(로이터).\n\n부모님께도 보내드리세요\n\n#생활경보 #오늘의뉴스 #외신 #핵잠수함 #한미협력 #안보 #로이터\n"
+}

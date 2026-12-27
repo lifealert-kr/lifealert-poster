@@ -1,0 +1,40 @@
+{
+ "publish": true,
+ "post_at": "2026-12-28T08:00:00+09:00",
+ "cat": "경제",
+ "date": "12.28",
+ "voice": "ko-KR-SunHiNeural",
+ "rate": "-4%",
+ "pitch": "-4Hz",
+ "share_img": true,
+ "segs": [
+  {
+   "lines": [["로이터가 주목한"], ["하이닉스의 ", "*이 칩"]],
+   "say": "로이터가 주목한 SK하이닉스의 칩이 하나 있는데요.",
+   "img": "Realistic news photo of a semiconductor cleanroom in South Korea with workers in full white bunny suits seen from behind, silicon wafers glowing under yellow light, no faces, no text",
+   "q": ["semiconductor cleanroom wafer"]
+  },
+  {
+   "lines": [["차세대 HBM4E"], ["*생산 시작"]],
+   "say": "엔비디아 납품사인 SK하이닉스가 차세대 HBM4E 생산을 시작했대요.",
+   "img": "",
+   "q": [],
+   "src": "로이터"
+  },
+  {
+   "lines": [["삼성이 빠르게"], ["*격차 좁히는 중"]],
+   "say": "올해 삼성이 빠르게 따라오면서 경쟁이 커진 가운데 나온 거라고 해요.",
+   "img": "Realistic news photo of close-up stacked memory chips on a circuit board next to an AI server rack in a data center, blue lighting, no text, no logos",
+   "q": ["memory chip data center"],
+   "src": "로이터"
+  },
+  {
+   "lines": [["대량 공급은"], ["*내년 하반기 전망"]],
+   "say": "분석가는 본격 대량 생산을 빠르면 내년 하반기로 봤어요.",
+   "img": "",
+   "q": [],
+   "src": "로이터"
+  }
+ ],
+ "caption": "로이터가 주목한, SK하이닉스의 이 칩?\n\nSK하이닉스가 27일 차세대 8단 HBM4E 생산을 시작했다고 밝혔습니다(로이터).\n여러 글로벌 고객사에 인증용 제품을 공급할 수 있게 됐다는 설명입니다(로이터).\n올해 삼성전자가 HBM 격차를 빠르게 좁히는 가운데 나온 발표입니다(로이터).\n옴디아 분석가는 본격 대량 생산이 빠르면 내년 하반기 엔비디아 신제품에 맞춰질 것으로 봤습니다(로이터).\n투자 권유가 아닌 보도 내용 전달입니다.\n\n부모님께도 보내드리세요\n\n#생활경보 #오늘의뉴스 #외신 #SK하이닉스 #HBM #반도체 #로이터\n"
+}
