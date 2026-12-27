@@ -46,3 +46,4 @@ queue/news-2026-12-27-1600.json
 queue/news-2026-12-27-1800.json
 queue/news-2026-12-27-2000.json
 queue/news-2026-12-28-0600.json
+queue/news-2026-12-28-0800.json
