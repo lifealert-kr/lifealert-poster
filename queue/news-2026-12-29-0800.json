@@ -1,0 +1,40 @@
+{
+ "publish": true,
+ "post_at": "2026-12-29T08:00:00+09:00",
+ "cat": "생활경보",
+ "date": "12.29",
+ "voice": "ko-KR-SunHiNeural",
+ "rate": "-4%",
+ "pitch": "-4Hz",
+ "share_img": true,
+ "segs": [
+  {
+   "lines": [["블룸버그가 경고한"], ["연휴의 ", "*이것"]],
+   "say": "블룸버그가 연말 연휴에 경고한 게 있는데요.",
+   "img": "Realistic news photo of a dark office at night in Seoul, South Korea with a single computer monitor glowing with abstract red warning patterns, empty chairs, no people, no text, no logos",
+   "q": ["cyber attack dark office monitor"]
+  },
+  {
+   "lines": [["연세대에서도"], ["*개인정보 유출"]],
+   "say": "연세대에서 주민번호와 계좌번호까지 새어 나갔대요.",
+   "img": "",
+   "q": [],
+   "src": "블룸버그"
+  },
+  {
+   "lines": [["삼성전자도"], ["*1600건 넘게 노출"]],
+   "say": "이달 삼성전자도 직원 전화번호 등 1600건 넘게 노출됐고요.",
+   "img": "Realistic news photo of a quiet bank branch interior in Asia during the holidays with empty teller counters and a security staff member seen from behind, no faces, no text, no logos",
+   "q": ["empty bank branch interior"],
+   "src": "블룸버그"
+  },
+  {
+   "lines": [["아시아 은행들"], ["*휴가 직원 복귀"]],
+   "say": "아시아 은행들은 휴가 간 직원까지 불러들였다고 해요.",
+   "img": "",
+   "q": [],
+   "src": "블룸버그"
+  }
+ ],
+ "caption": "블룸버그가 경고한, 연말 연휴의 이것?\n\n연말 연휴 주말, 해커들이 아시아 곳곳에서 새 공격에 나섰습니다(블룸버그).\n연세대는 주민번호·계좌번호·병역 기록이 유출돼 경찰에 수사를 요청했습니다(블룸버그).\n이달 삼성전자도 직원 전화번호 등 개인정보 1600건 넘게 노출됐다고 보도됐습니다(블룸버그).\n지역 은행들은 주말 휴가 중인 직원까지 불러들이고 있습니다(블룸버그).\n\n부모님께도 보내드리세요\n\n#생활경보 #오늘의뉴스 #외신 #해킹 #개인정보유출 #보안 #블룸버그\n"
+}

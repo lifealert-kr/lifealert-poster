@@ -1,0 +1,40 @@
+{
+ "publish": true,
+ "post_at": "2026-12-29T06:00:00+09:00",
+ "cat": "사회",
+ "date": "12.29",
+ "voice": "ko-KR-SunHiNeural",
+ "rate": "-4%",
+ "pitch": "-4Hz",
+ "share_img": true,
+ "segs": [
+  {
+   "lines": [["로이터가 짚은"], ["공짜 AI의 ", "*이 실수"]],
+   "say": "로이터가 짚은 정부 공짜 AI의 실수가 있는데요.",
+   "img": "Realistic news photo of a person's hands holding a smartphone with a blurred generic chatbot chat screen, cafe table in Seoul, South Korea, no faces, no text, no logos",
+   "q": ["smartphone chatbot hands"]
+  },
+  {
+   "lines": [["9.11과 9.9"], ["*뭐가 크냐에 오답"]],
+   "say": "9.11과 9.9 중 뭐가 큰지 묻는 질문도 틀렸대요.",
+   "img": "",
+   "q": [],
+   "src": "로이터"
+  },
+  {
+   "lines": [["대통령실"], ["*총력 대응 선언"]],
+   "say": "대통령실은 총력을 다해 고치는 중이라고 밝혔어요.",
+   "img": "Realistic news photo of a South Korean telecom data center with rows of server racks and blue lights, engineers seen from behind, no faces, no text, no logos",
+   "q": ["data center server racks"],
+   "src": "로이터"
+  },
+  {
+   "lines": [["체험단 의견은"], ["*수요일까지 받아요"]],
+   "say": "체험단 의견은 수요일까지 받는다고 해요.",
+   "img": "",
+   "q": [],
+   "src": "로이터"
+  }
+ ],
+ "caption": "로이터가 짚은, 정부 공짜 AI의 이 실수?\n\n정부가 이달 내놓은 무료 AI 서비스 '모두의 AI'에서 오류가 잇따랐습니다(로이터).\n9.11과 9.9 중 어느 쪽이 큰지 같은 간단한 질문에도 틀린 답을 냈다고 과기부가 밝혔습니다(로이터).\n카카오·SK텔레콤·KT 컨소시엄이 질문·답변 학습으로 고칠 계획이고, 대통령실은 \"총력 대응\"을 말했습니다(로이터).\n체험단 의견은 수요일까지 받습니다(로이터).\n\n부모님께도 보내드리세요\n\n#생활경보 #오늘의뉴스 #외신 #모두의AI #인공지능 #로이터\n"
+}
