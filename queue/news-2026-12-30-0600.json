@@ -1,0 +1,40 @@
+{
+ "publish": true,
+ "post_at": "2026-12-30T06:00:00+09:00",
+ "cat": "사회",
+ "date": "12.30",
+ "voice": "ko-KR-SunHiNeural",
+ "rate": "-4%",
+ "pitch": "-4Hz",
+ "share_img": true,
+ "segs": [
+  {
+   "lines": [["로이터가 짚은"], ["북한 해커의 ", "*이 기록"]],
+   "say": "로이터가 짚은 북한 해커의 기록이 있는데요.",
+   "img": "Realistic news photo of a dark room with glowing computer monitors showing blurred lines of code and a digital coin graphic, hands on a keyboard seen from behind, no faces, no text, no logos",
+   "q": ["hacker computer code dark room"]
+  },
+  {
+   "lines": [["올해 가상자산"], ["*9조 3천억 원 털었다"]],
+   "say": "올해 가상자산 9조 3천억 원어치를 훔쳤대요.",
+   "img": "",
+   "q": [],
+   "src": "로이터"
+  },
+  {
+   "lines": [["해외 기업 노려"], ["*역대 최대 규모"]],
+   "say": "해외 기업을 노렸고, 역대 최대 규모라고 해요.",
+   "img": "Realistic news photo of the exterior of a modern government intelligence office building in Seoul, South Korea, at dusk, empty plaza, no people, no text, no logos",
+   "q": ["Seoul government building dusk"],
+   "src": "로이터"
+  },
+  {
+   "lines": [["국정원이"], ["*29일 보고서로 밝혀"]],
+   "say": "국정원이 29일 보고서로 밝힌 내용이에요.",
+   "img": "",
+   "q": [],
+   "src": "로이터"
+  }
+ ],
+ "caption": "로이터가 짚은, 북한 해커의 이 기록?\n\n북한이 올해 해외 기업에서 훔친 가상자산이 9조 3천억 원(69억 5천만 달러)어치에 이른다고 로이터가 전했습니다(로이터).\n역대 가장 많은 규모입니다(로이터).\n한국 국가정보원이 29일 낸 보고서에서 밝힌 내용입니다(로이터).\n\n부모님께도 보내드리세요\n\n#생활경보 #오늘의뉴스 #외신 #북한해킹 #가상자산 #국정원 #로이터\n"
+}
