@@ -1,0 +1,73 @@
+{
+ "publish": true,
+ "post_at": "2026-12-31T06:00:00+09:00",
+ "cat": "사회",
+ "date": "12.31",
+ "voice": "ko-KR-SunHiNeural",
+ "rate": "-4%",
+ "pitch": "-4Hz",
+ "share_img": true,
+ "segs": [
+  {
+   "lines": [
+    [
+     "AP가 주목한"
+    ],
+    [
+     "한국 입양의 ",
+     "*이 기록"
+    ]
+   ],
+   "say": "AP가 주목한 한국 입양 기록이 있는데요.",
+   "img": "Realistic news photo of a quiet, nearly empty departure hall at Incheon airport in South Korea at dusk, an empty row of seats and a small teddy bear on one seat, no people, no text, no logos",
+   "q": [
+    "Incheon airport empty departure hall"
+   ]
+  },
+  {
+   "lines": [
+    [
+     "올해 해외 입양"
+    ],
+    [
+     "*70년 만에 0명"
+    ]
+   ],
+   "say": "올해 해외로 간 아이가 70여 년 만에 처음 0명이래요.",
+   "img": "",
+   "q": [],
+   "src": "AP"
+  },
+  {
+   "lines": [
+    [
+     "전쟁 뒤 해외로"
+    ],
+    [
+     "*약 20만 명"
+    ]
+   ],
+   "say": "전쟁 뒤 해외로 간 아이는 약 20만 명이었다고 해요.",
+   "img": "Realistic news photo of a South Korean government welfare office with neat stacks of archived paper files and folders on shelves, no people, no faces, no text, no logos",
+   "q": [
+    "government archive files shelves"
+   ],
+   "src": "AP"
+  },
+  {
+   "lines": [
+    [
+     "정부 목표"
+    ],
+    [
+     "*2029년 완전 중단"
+    ]
+   ],
+   "say": "정부는 2029년까지 완전히 끝낼 계획이에요.",
+   "img": "",
+   "q": [],
+   "src": "AP"
+  }
+ ],
+ "caption": "AP가 주목한, 한국 입양의 이 기록?\n\n한국이 올해 해외로 입양 보낸 아이가 0명으로 한 해를 마무리할 전망입니다. 70여 년 만에 처음입니다(AP).\n한국전쟁 뒤 70여 년 동안 미국·유럽 등으로 입양된 아이는 약 20만 명입니다(AP).\n해외 입양 승인은 2023년 79명, 2024년 58명, 2025년 24명으로 줄었고, 1980년대 중반엔 한 해 8,300명이 넘었습니다(AP).\n2025년 7월 정부가 민간 기관 대신 입양 업무를 직접 맡은 뒤 친척이 아닌 가정으로의 해외 입양 승인은 없었습니다(AP).\n정부는 2029년까지 해외 입양을 완전히 끝낼 계획입니다(AP).\n\n부모님께도 보내드리세요\n\n#생활경보 #오늘의뉴스 #외신 #해외입양 #입양 #보건복지부 #AP"
+}

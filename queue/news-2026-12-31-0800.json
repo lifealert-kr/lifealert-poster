@@ -1,0 +1,73 @@
+{
+ "publish": true,
+ "post_at": "2026-12-31T08:00:00+09:00",
+ "cat": "경제",
+ "date": "12.31",
+ "voice": "ko-KR-SunHiNeural",
+ "rate": "-4%",
+ "pitch": "-4Hz",
+ "share_img": true,
+ "segs": [
+  {
+   "lines": [
+    [
+     "외신이 짚은"
+    ],
+    [
+     "네이버 인수 ",
+     "*막힌 이유"
+    ]
+   ],
+   "say": "외신이 짚은 네이버 인수가 막힌 이유인데요.",
+   "img": "Realistic news photo of a smartphone on an office desk in Seoul, South Korea, showing an abstract cryptocurrency trading chart, a coffee cup nearby, hands not visible, no faces, no text, no logos",
+   "q": [
+    "smartphone crypto chart desk"
+   ]
+  },
+  {
+   "lines": [
+    [
+     "업비트 운영사"
+    ],
+    [
+     "*15조 원 인수"
+    ]
+   ],
+   "say": "네이버가 업비트 운영사를 15조 원에 사려 했는데요.",
+   "img": "",
+   "q": [],
+   "src": "인베스팅닷컴"
+  },
+  {
+   "lines": [
+    [
+     "업비트 거래 비중"
+    ],
+    [
+     "*약 70%"
+    ]
+   ],
+   "say": "공정위는 업비트가 거래 약 70%를 쥐었다고 봤대요.",
+   "img": "Realistic news photo of the exterior of a modern government office building in Sejong, South Korea on a clear winter day, no people, no text, no logos",
+   "q": [
+    "Sejong government building exterior"
+   ],
+   "src": "인베스팅닷컴"
+  },
+  {
+   "lines": [
+    [
+     "협력은 가능"
+    ],
+    [
+     "*인수만 불허"
+    ]
+   ],
+   "say": "다만 두 회사의 협력은 막지 않는다고 해요.",
+   "img": "",
+   "q": [],
+   "src": "인베스팅닷컴"
+  }
+ ],
+ "caption": "외신이 짚은, 네이버 업비트 인수가 막힌 이유?\n\n공정거래위원회가 네이버파이낸셜의 두나무(업비트 운영사) 인수를 막았습니다(인베스팅닷컴).\n2025년 11월 발표된 이 거래는 두나무 가치를 15조 1천억 원(113억 4천만 달러)으로 매긴 주식 교환 방식이었습니다(인베스팅닷컴).\n공정위는 업비트가 국내 가상자산 거래의 약 70%를, 네이버가 온라인 결제의 약 59%, 검색의 62%를 차지한다고 봤습니다(인베스팅닷컴).\n두 회사가 합치면 원화 스테이블코인 발행·유통·결제를 한꺼번에 쥘 수 있다는 점도 우려로 꼽았습니다(인베스팅닷컴).\n두 회사의 협력은 여전히 가능하다고 밝혔습니다(인베스팅닷컴).\n\n부모님께도 보내드리세요\n\n#생활경보 #오늘의뉴스 #외신 #네이버 #업비트 #공정위 #스테이블코인"
+}
