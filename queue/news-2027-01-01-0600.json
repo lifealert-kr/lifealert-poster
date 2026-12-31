@@ -15,7 +15,7 @@
   {"lines": [["6월 고점까지"],["*두 배 넘게 상승"]],
    "say": "코스피는 6월까지 두 배 넘게 올랐는데요.",
    "img": "", "q": [], "src": "블룸버그"},
-  {"lines": [["삼성·하이닉스"],["고점보다 ","*50% 넘게 하락"]],
+  {"lines": [["삼성·하이닉스 고점"],["*50% 넘게 하락"]],
    "say": "삼성과 하이닉스는 고점보다 절반 넘게 빠졌대요.",
    "img": "Realistic news photo of a silicon semiconductor wafer reflecting cool blue cleanroom light on a dark table, close-up, no people, no text, no logos",
    "q": ["semiconductor wafer close up"], "src": "블룸버그"},
