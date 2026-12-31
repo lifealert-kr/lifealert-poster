@@ -1,0 +1,27 @@
+{
+ "publish": true,
+ "post_at": "2027-01-01T08:00:00+09:00",
+ "cat": "생활경보",
+ "date": "1.01",
+ "voice": "ko-KR-SunHiNeural",
+ "rate": "-4%",
+ "pitch": "-4Hz",
+ "share_img": true,
+ "segs": [
+  {"lines": [["로이터가 짚은"],["새해 ","*금리의 이 신호"]],
+   "say": "로이터가 짚은 새해 금리 신호인데요.",
+   "img": "Realistic news photo of a South Korean bank branch exterior in Seoul on a cold winter morning, glass doors, empty sidewalk, no people, no faces, no text, no logos",
+   "q": ["seoul bank branch exterior winter"]},
+  {"lines": [["지난해 물가"],["*2.7% 상승"]],
+   "say": "지난해 물가는 2.7% 올랐다고 해요.",
+   "img": "", "q": [], "src": "로이터"},
+  {"lines": [["12월 물가"],["예상 넘은 ","*2.9%"]],
+   "say": "12월은 예상을 넘어 2.9%였는데요.",
+   "img": "Realistic news photo of a supermarket produce aisle in Seoul, South Korea with fruit and vegetables on shelves, blurred price tags, no people, no text, no logos",
+   "q": ["korean supermarket produce aisle"], "src": "로이터"},
+  {"lines": [["새해"],["*금리 인상 ","근거 커져"]],
+   "say": "한국은행이 금리를 더 올릴 근거가 커졌대요.",
+   "img": "", "q": [], "src": "로이터"}
+ ],
+ "caption": "로이터가 짚은, 새해 금리의 이 신호?\n\n2026년 소비자물가는 2.7% 올라 2025년 2.1%보다 상승 폭이 커졌습니다(로이터).\n12월 물가는 1년 전보다 2.9% 올라 로이터 예상치 2.68%를 넘었습니다(로이터).\n한국은행 목표치 2%를 더 벗어나면서 2027년 금리 인상을 다시 할 근거가 커졌다고 전했습니다(로이터).\n권대영 기재부 차관은 올해 물가가 2.4%로 낮아질 전망이지만 안심할 수 없다고 밝혔습니다(로이터).\n\n부모님께도 보내드리세요\n\n#생활경보 #오늘의뉴스 #외신 #물가 #금리 #한국은행 #대출"
+}

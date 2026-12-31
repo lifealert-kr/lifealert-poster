@@ -1,0 +1,27 @@
+{
+ "publish": true,
+ "post_at": "2027-01-01T06:00:00+09:00",
+ "cat": "경제",
+ "date": "1.01",
+ "voice": "ko-KR-SunHiNeural",
+ "rate": "-4%",
+ "pitch": "-4Hz",
+ "share_img": true,
+ "segs": [
+  {"lines": [["블룸버그가 본"],["코스피의 ","*이 교훈"]],
+   "say": "블룸버그가 본 지난해 코스피의 교훈인데요.",
+   "img": "Realistic news photo of a dim trading room in Seoul, South Korea at dusk with blurred glowing abstract stock chart lines on large screens, empty chairs, no people, no faces, no text, no logos",
+   "q": ["seoul trading room screens"]},
+  {"lines": [["6월 고점까지"],["*두 배 넘게 상승"]],
+   "say": "코스피는 6월까지 두 배 넘게 올랐는데요.",
+   "img": "", "q": [], "src": "블룸버그"},
+  {"lines": [["삼성·하이닉스"],["고점보다 ","*50% 넘게 하락"]],
+   "say": "삼성과 하이닉스는 고점보다 절반 넘게 빠졌대요.",
+   "img": "Realistic news photo of a silicon semiconductor wafer reflecting cool blue cleanroom light on a dark table, close-up, no people, no text, no logos",
+   "q": ["semiconductor wafer close up"], "src": "블룸버그"},
+  {"lines": [["월가 목표치"],["최대 ","*42% 낮춰"]],
+   "say": "월가 은행들은 목표치를 최대 42% 내렸다고 해요.",
+   "img": "", "q": [], "src": "블룸버그"}
+ ],
+ "caption": "블룸버그가 본, 지난해 코스피의 이 교훈?\n\n코스피는 6월 고점까지 두 배 넘게 올랐다가 세계 AI 주식 급락에 휩쓸렸습니다(블룸버그).\n그 결과 2026년 상승률은 22%로 줄었습니다(블룸버그).\n삼성전자와 SK하이닉스는 한 해 동안 최소 49% 올랐지만, 6월 고점보다는 50% 넘게 내려왔습니다(블룸버그).\nJP모건·골드만삭스·씨티는 코스피 목표치를 최대 42%까지 낮췄습니다(블룸버그).\n블룸버그는 이 흐름을 'AI가 남긴 교훈'으로 짚었습니다(블룸버그).\n\n부모님께도 보내드리세요\n\n#생활경보 #오늘의뉴스 #외신 #코스피 #삼성전자 #SK하이닉스 #주식"
+}
