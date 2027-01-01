@@ -1,0 +1,27 @@
+{
+ "publish": true,
+ "post_at": "2027-01-02T06:00:00+09:00",
+ "cat": "경제",
+ "date": "1.02",
+ "voice": "ko-KR-SunHiNeural",
+ "rate": "-4%",
+ "pitch": "-4Hz",
+ "share_img": true,
+ "segs": [
+  {"lines": [["로이터가 놀란"],["작년 수출의 ","*이 기록"]],
+   "say": "로이터가 놀란 작년 수출 기록인데요.",
+   "img": "Realistic news photo of a busy container port in Busan, South Korea at sunrise with stacked colorful shipping containers and gantry cranes, wide shot, no people, no faces, no text, no logos",
+   "q": ["busan container port sunrise"]},
+  {"lines": [["작년 한 해 수출"],["*68% 넘게 증가"]],
+   "say": "작년 수출이 68% 넘게 늘었다고 해요.",
+   "img": "", "q": [], "src": "로이터"},
+  {"lines": [["1973년 이후"],["*가장 큰 증가"]],
+   "say": "1973년 이후 가장 크게 늘었대요.",
+   "img": "Realistic news photo of a large cargo ship loaded with containers sailing out of a South Korean harbor at dusk, calm sea, no people, no text, no logos",
+   "q": ["container ship leaving harbor dusk"], "src": "로이터"},
+  {"lines": [["세계 수출 순위"],["*4위 오를 듯"]],
+   "say": "세계 4위 수출국이 될 거라고 해요.",
+   "img": "", "q": [], "src": "로이터"}
+ ],
+ "caption": "로이터가 놀란, 작년 한국 수출의 이 기록?\n\n2026년 한국 수출은 68.2% 늘어 1조 1,900억 달러를 기록했습니다(로이터).\n증가 폭은 1973년 이후 가장 큽니다(로이터).\n12월 수출은 1,413억 달러로 1년 전보다 103.3% 늘었고, 반도체는 258.5% 증가했습니다(로이터).\n연간 무역흑자는 4,048억 달러로 종전 최고인 2017년 952억 달러를 크게 넘었습니다(로이터).\n산업부는 한국이 중국·미국·독일에 이어 세계 4위 수출국이 될 것으로 봤습니다(로이터).\n\n부모님께도 보내드리세요\n\n#생활경보 #오늘의뉴스 #외신 #수출 #반도체 #무역흑자"
+}
