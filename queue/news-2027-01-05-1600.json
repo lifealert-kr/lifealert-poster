@@ -35,8 +35,8 @@
    "say": "전남 영암 삼호읍이에요. 배를 만드는 조선소가 있는데 일손이 모자랐거든요.",
    "img": "",
    "q": [
-    "shipyard worker",
-    "welding"
+    "welding",
+    "welder"
    ],
    "src": "일본 ANN"
   },
@@ -69,8 +69,8 @@
    "say": "일본도 똑같이 일손이 모자라니까 궁금했던 거죠. 여러분 동네는 어떤가요?",
    "img": "",
    "q": [
-    "korea village",
-    "harbor sunset"
+    "harbor sunset",
+    "harbor"
    ],
    "src": "일본 ANN"
   }
